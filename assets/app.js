@@ -64,6 +64,7 @@
   const FLAG_ICONS = {
     "industryLeader": '<path d="M7 1l1.7 3.5 3.8.6-2.8 2.7.7 3.8L7 9.8l-3.4 1.8.7-3.8L1.5 5.1l3.8-.6L7 1z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>',
     "unconventional": '<path d="M7 1l-3 7h3v5l3-7H7V1z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>',
+    "hasMotion": '<path d="M4.5 3.2v7.6L11 7 4.5 3.2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/>',
     "webstacksClient": '<rect x="2" y="3" width="10" height="8" rx="1.5" stroke="currentColor" stroke-width="1.2"/><path d="M5 7h4M7 5v4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>',
   };
   const SIZE_ICONS = {
@@ -697,6 +698,7 @@
     const flagsEl = document.getElementById("filter-flags");
     flagsEl.appendChild(makeSideOption("flags", "industryLeader", "Industry Leader", state.entries.filter(e => e.industryLeader).length, FLAG_ICONS.industryLeader));
     flagsEl.appendChild(makeSideOption("flags", "unconventional", "Unconventional", state.entries.filter(e => e.unconventional).length, FLAG_ICONS.unconventional));
+    flagsEl.appendChild(makeSideOption("flags", "hasMotion", "Has motion", state.entries.filter(e => e.video).length, FLAG_ICONS.hasMotion));
     flagsEl.appendChild(makeSideOption("flags", "webstacksClient", "Webstacks Client", state.entries.filter(e => e.webstacksClient).length, FLAG_ICONS.webstacksClient));
   }
   function defaultIcon(){ return '<circle cx="7" cy="7" r="2.5" stroke="currentColor" stroke-width="1.2"/>'; }
@@ -821,6 +823,7 @@
       if (f.flags.has("industryLeader") && e.industryLeader) any = true;
       if (f.flags.has("unconventional") && e.unconventional) any = true;
       if (f.flags.has("webstacksClient") && e.webstacksClient) any = true;
+      if (f.flags.has("hasMotion") && e.video) any = true;
       if (!any) return false;
     }
     if (state.activeCustomTags.size) {
@@ -848,6 +851,43 @@
 
   // ------- Render -------
   const EDIT_TABLE_PAGE_SIZE = 75;
+
+  // ------- Motion thumbnails -------
+  // Entries with a `video` get a muted looping clip (the site's loader / hero animation) layered
+  // over the still screenshot. The clip only downloads and plays while its card is on screen, and
+  // is skipped entirely for reduced-motion / data-saver users. The still stays underneath as the poster.
+  // (function declaration + uninitialised var on purpose: boot() renders before this point in the file runs)
+  function motionAllowed() {
+    return !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) &&
+           !(navigator.connection && navigator.connection.saveData);
+  }
+  var motionObserver;
+
+  function motionTag(e, cls) {
+    if (!e.video || !motionAllowed()) return "";
+    return `<video class="${cls}" data-src="${escapeHtml(e.video)}" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>`;
+  }
+
+  function initCardMotion(root) {
+    if (motionObserver) { motionObserver.disconnect(); motionObserver = null; }
+    const vids = root.querySelectorAll("video.card-motion");
+    if (!vids.length || !("IntersectionObserver" in window)) return;
+    motionObserver = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const v = en.target;
+        if (en.isIntersecting) {
+          if (!v.src) {
+            v.addEventListener("playing", () => v.classList.add("is-playing"), { once: true });
+            v.src = v.dataset.src;
+          }
+          const p = v.play(); if (p && p.catch) p.catch(() => {});
+        } else {
+          v.pause();
+        }
+      });
+    }, { threshold: 0.4 });
+    vids.forEach(v => motionObserver.observe(v));
+  }
 
   function render() {
     const grid        = document.getElementById("grid");
@@ -922,6 +962,7 @@
       grid.querySelectorAll(".card-visit-btn").forEach(a => a.addEventListener("click", e => {
         e.stopPropagation();
       }));
+      initCardMotion(grid);
       renderPagination(state.page, totalPages);
     }
 
@@ -1535,7 +1576,7 @@
 
     const faved = state.favorites.has(e.id);
     const thumb = e.screenshot
-      ? `<img src="${escapeHtml(e.screenshot)}" alt="${escapeHtml(e.name)} screenshot" loading="lazy" />`
+      ? `<img src="${escapeHtml(e.screenshot)}" alt="${escapeHtml(e.name)} screenshot" loading="lazy" />${motionTag(e, "card-motion")}`
       : `<div class="placeholder"><span class="ph-domain">${escapeHtml(e.domain || e.name)}</span><span class="ph-note">screenshot pending</span></div>`;
 
     return `
@@ -1792,7 +1833,7 @@
     Object.entries(state.filters).forEach(([cat, set]) => {
       set.forEach(v => {
         const display = cat === "standoutElements" ? v.split("::")[1]
-                      : cat === "flags" ? (v === "industryLeader" ? "★ Industry Leader" : v === "unconventional" ? "⚡ Unconventional" : "✦ Webstacks Client")
+                      : cat === "flags" ? (v === "industryLeader" ? "★ Industry Leader" : v === "unconventional" ? "⚡ Unconventional" : v === "hasMotion" ? "▶ Has motion" : "✦ Webstacks Client")
                       : v;
         chips.push(`<button class="active-chip" data-cat="${escapeHtml(cat)}" data-val="${escapeHtml(v)}">${escapeHtml(display)}</button>`);
       });
@@ -1973,7 +2014,7 @@
     }
 
     body.innerHTML = `
-      <div class="detail-thumb">${e.screenshot ? `<img src="${escapeHtml(e.screenshot)}" alt="${escapeHtml(e.name)}"/>` : `<div class="detail-thumb-empty">screenshot pending</div>`}</div>
+      <div class="detail-thumb">${e.screenshot ? `<img src="${escapeHtml(e.screenshot)}" alt="${escapeHtml(e.name)}"/>` : `<div class="detail-thumb-empty">screenshot pending</div>`}${e.video && motionAllowed() ? `<video class="detail-motion" src="${escapeHtml(e.video)}" muted loop autoplay playsinline tabindex="-1" aria-hidden="true"></video>` : ""}</div>
       <div class="detail-header">
         <div>
           <div class="detail-name">${escapeHtml(e.name)}</div>

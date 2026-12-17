@@ -73,7 +73,8 @@ web-inspo-library/
 ├── assets/
 │   ├── styles.css                     # all styles, single file
 │   ├── app.js                         # all JS, single file (no build)
-│   └── screenshots/                   # <id>.jpg — 800px JPEGs
+│   ├── screenshots/                   # <id>.jpg — 800px JPEGs
+│   └── motion/                        # <id>.mp4 — 6s muted looping loader/hero clips (pilot: 16 entries)
 ├── data/
 │   ├── inspiration.json               # SOURCE OF TRUTH
 │   ├── inspiration.js                 # auto-generated shim, window.INSPIRATION_DATA, used for file:// preview
@@ -93,6 +94,8 @@ web-inspo-library/
 │   ├── apply_edits.py                 # take downloaded JSON from editor fallback → write to disk
 │   ├── build-inspiration-js.js        # Netlify build step: regen inspiration.js from inspiration.json
 │   ├── capture_screenshots.py         # Playwright bulk capture
+│   ├── capture_motion.py              # record + encode + attach the animated-thumbnail clips (see §6)
+│   ├── encode_motion.swift            # frames -> H.264 MP4 via AVFoundation (no ffmpeg on this Mac)
 │   ├── deploy.sh                      # FALLBACK zip deploy (avoid; use git push)
 │   ├── pull_submissions.py            # fetch new submit-url Netlify Form rows
 │   ├── drop_in_workflow.md            # playbook for Claude when adding URLs from chat
@@ -133,6 +136,7 @@ web-inspo-library/
   "industryLeader": true,
   "unconventional": false,
   "typefaces": ["Inter"],
+  "video": "assets/motion/<id>.mp4",            // OPTIONAL animated thumbnail; absent = still screenshot only
   "createdAt": "...",
   "source": "manual-add" | "figma-export" | "notion-seed" | "claude-add"
 }
@@ -170,6 +174,7 @@ If you ever edit `inspiration.json` by hand without using a script, you must re-
 - Filter bar: Design System Elements / Design Aesthetic / Word Association dropdowns + sort + clear
 - Grid of cards (12 per page) showing thumbnail + name + Industry tags + Word Association tags
 - Click a card → detail dialog with all tags, Visit Site button, Download Screenshot button
+- **Motion thumbnails**: entries with `video` get a muted looping `<video>` layered over the still. It loads and plays only while its card is >=40% on screen (IntersectionObserver in `initCardMotion`), pauses off screen, fades in once `playing` fires, and is skipped for `prefers-reduced-motion` / data-saver. The detail dialog plays the clip too. Sidebar Flags has a "Has motion" filter. Grid cards only — album cards and the edit table still show stills.
 
 ### Edit mode (token-gated)
 
@@ -256,6 +261,18 @@ python3 scripts/capture_screenshots.py --only id1,id2 --redo
 ```
 
 Uses Playwright + headless Chromium. 4 in parallel by default, ~25s timeout each. Failures are logged to `data/screenshot-capture-report.json`. Sandbox proxy blocks the open web — must run on Hunter's Mac.
+
+### Motion clips (animated thumbnails)
+
+```sh
+python3 scripts/capture_motion.py --only id1,id2     # specific entries
+python3 scripts/capture_motion.py --new              # claude-add entries from today without a clip
+python3 scripts/capture_motion.py --all-missing      # everything without one (~40 min for the library)
+```
+
+Records ~6s from the moment of navigation (so the loader is caught) using CDP `Page.startScreencast`, trims leading blank frames, resamples to 15 fps, encodes 800x500 H.264 at ~0.5 Mbps (~200-400 KB) with `scripts/encode_motion.swift`, then writes `video` onto the entry. Clips under `--min-motion` (static heroes) are not attached; the report is `data/motion-report.json`. Review a contact sheet of the results before pushing. NOT yet part of `add_and_push.py`: new sites get a still only until `--new` is run.
+
+**Storage**: clips live in git under `assets/motion/`. Fine for a pilot (~6 MB); at library scale (~150 MB, repo is already ~210 MB) move them to object storage (R2 / Supabase) and store a full URL in `video` — the front end uses the string as-is.
 
 ### Deploys
 
@@ -384,6 +401,8 @@ Sorted by priority Hunter has expressed.
 - **Edit mode View toggle is hidden without a token**. To regain access on a different browser: visit `?edit=THE_SECRET`. To clear: visit `?edit=off` or `?edit=logout`.
 - **The fallback `deploy.sh`** bypasses GitHub. If you use it, the next save via the editor will conflict with the divergent state. Recovery: pull the live state via the Netlify CLI or just re-do edits on top of `git pull`.
 - **`scripts/.env`** is for the legacy fallback deploy only (Netlify PAT). Don't put `EDIT_SECRET` or `GITHUB_TOKEN` there — those live in Netlify env vars and never touch local disk.
+- **Motion/`boot()` ordering**: `boot()` renders before later parts of `app.js` execute, so helpers used by `renderCard` must be function declarations or uninitialised `var`s — a top-level `const`/`let` added below `boot` is in the temporal dead zone and the whole grid fails to render (this bit the motion helpers).
+- **Motion clips and bot walls**: sites behind a Cloudflare challenge or consent wall produce a clip of the wall. Check the filmstrip; recapture with `--only` after fixing, or leave the entry still-only.
 
 ---
 

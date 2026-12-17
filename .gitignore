@@ -24,3 +24,6 @@ __pycache__/
 # Node / Netlify
 node_modules/
 .netlify/
+
+# AVAssetWriter temp files
+assets/motion/*.sb-*

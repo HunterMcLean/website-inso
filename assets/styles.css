@@ -450,6 +450,13 @@ body.shared-album-mode .filter-bar { display: none; }
   border: 1px solid var(--border);
 }
 .card-thumb img { width: 100%; height: auto; display: block; }
+/* Motion thumbnail: the clip fades in over the still once it is actually playing */
+.card-motion {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: top center;
+  opacity: 0; transition: opacity 280ms ease; pointer-events: none;
+}
+.card-motion.is-playing { opacity: 1; }
 .card-fav-btn {
   position: absolute; top: 8px; right: 8px;
   width: 28px; height: 28px;
@@ -600,8 +607,10 @@ dialog#detail::backdrop { background: rgba(0,0,0,0.7); backdrop-filter: blur(2px
   background: var(--surface-2);
   margin-bottom: 20px;
   overflow: hidden;
+  position: relative;
   border: 1px solid var(--border);
 }
+.detail-motion { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 .detail-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 .detail-thumb-empty {
   display: flex; align-items: center; justify-content: center;
