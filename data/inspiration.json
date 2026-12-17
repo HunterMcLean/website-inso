@@ -27002,6 +27002,825 @@
       "screenshot": "assets/screenshots/billow-billow-so.jpg",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
       "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+    },
+    {
+      "name": "Pylon",
+      "url": "https://www.usepylon.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI"
+      ],
+      "designAesthetic": [
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Modern",
+        "Dynamic",
+        "Technical",
+        "Punchy/Bold"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Gradient Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [
+          "Trustbar"
+        ],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Die Grotesk"
+      ],
+      "siteStructure": [],
+      "domain": "usepylon.com",
+      "id": "pylon-usepylon-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/pylon-usepylon-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:42:48Z"
+    },
+    {
+      "name": "Clusia",
+      "url": "https://www.clusia.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "FinTech"
+      ],
+      "designAesthetic": [
+        "Dark Mode",
+        "Editorial"
+      ],
+      "wordAssociations": [
+        "Premium",
+        "Serious",
+        "Authoritative",
+        "Editorial"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Photography Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Die Grotesk",
+        "Vitruv Text"
+      ],
+      "siteStructure": [],
+      "domain": "clusia.com",
+      "id": "clusia-clusia-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/clusia-clusia-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:42:54Z"
+    },
+    {
+      "name": "Sphere",
+      "url": "https://www.getsphere.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "FinTech",
+        "AI"
+      ],
+      "designAesthetic": [
+        "Editorial",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Modern",
+        "Premium",
+        "Editorial",
+        "Authoritative"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Illustrations/Animations"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [
+          "Trustbar"
+        ],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Cambon",
+        "Cofo Gothic"
+      ],
+      "siteStructure": [],
+      "domain": "getsphere.com",
+      "id": "sphere-getsphere-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/sphere-getsphere-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:42:57Z"
+    },
+    {
+      "name": "Zero",
+      "url": "https://zero.inc",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "Sales Tech",
+        "AI"
+      ],
+      "designAesthetic": [
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Playful",
+        "Punchy/Bold",
+        "Modern",
+        "Trendy"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "3D Graphics",
+          "Illustrations/Animations"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Geomanist",
+        "Geist"
+      ],
+      "siteStructure": [],
+      "domain": "zero.inc",
+      "id": "zero-zero-inc",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/zero-zero-inc.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:04Z"
+    },
+    {
+      "name": "Vendredi Society",
+      "url": "https://vendredi-society.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "Agency"
+      ],
+      "designAesthetic": [
+        "Editorial"
+      ],
+      "wordAssociations": [
+        "Unconventional",
+        "Experiential",
+        "Trendy",
+        "Editorial"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "3D Graphics",
+          "Loading Animation"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": true,
+      "typefaces": [
+        "Roobert"
+      ],
+      "siteStructure": [],
+      "domain": "vendredi-society.com",
+      "id": "vendredi-society-vendredi-society-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/vendredi-society-vendredi-society-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:08Z"
+    },
+    {
+      "name": "Inflight",
+      "url": "https://inflight.co",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "Dev Tools"
+      ],
+      "designAesthetic": [
+        "Dark Mode",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Modern",
+        "Dynamic",
+        "Premium",
+        "Subtle"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Photography Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Inter"
+      ],
+      "siteStructure": [],
+      "domain": "inflight.co",
+      "id": "inflight-inflight-co",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/inflight-inflight-co.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:11Z"
+    },
+    {
+      "name": "AskAiRank",
+      "url": "https://askairank.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "MarTech"
+      ],
+      "designAesthetic": [
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Friendly",
+        "Modern",
+        "Approachable",
+        "Technical"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Data Visualization"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Geist",
+        "Inter"
+      ],
+      "siteStructure": [],
+      "domain": "askairank.com",
+      "id": "askairank-askairank-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/askairank-askairank-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:15Z"
+    },
+    {
+      "name": "Paradev",
+      "url": "https://paradev.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "Dev Tools"
+      ],
+      "designAesthetic": [
+        "Dark Mode",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Technical",
+        "Modern",
+        "Subtle",
+        "Serious"
+      ],
+      "standoutElements": {
+        "Overall Styles": [],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Geist"
+      ],
+      "siteStructure": [],
+      "domain": "paradev.com",
+      "id": "paradev-paradev-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/paradev-paradev-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:18Z"
+    },
+    {
+      "name": "Sigma",
+      "url": "https://www.sigmabrowser.com",
+      "companyType": [
+        "B2C"
+      ],
+      "companyIndustry": [
+        "AI"
+      ],
+      "designAesthetic": [
+        "Dark Mode"
+      ],
+      "wordAssociations": [
+        "Modern",
+        "Trendy",
+        "Premium",
+        "Dynamic"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Gradient Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Overused Grotesk"
+      ],
+      "siteStructure": [],
+      "domain": "sigmabrowser.com",
+      "id": "sigma-sigmabrowser-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/sigma-sigmabrowser-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:22Z"
+    },
+    {
+      "name": "Pool",
+      "url": "https://poolmoney.com",
+      "companyType": [
+        "B2C"
+      ],
+      "companyIndustry": [
+        "FinTech"
+      ],
+      "designAesthetic": [
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Friendly",
+        "Approachable",
+        "Premium",
+        "Modern"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Illustrations/Animations"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Söhne",
+        "Söhne Mono"
+      ],
+      "siteStructure": [],
+      "domain": "poolmoney.com",
+      "id": "pool-poolmoney-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/pool-poolmoney-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:24Z"
+    },
+    {
+      "name": "Exa",
+      "url": "https://exa.ai",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "Dev Tools"
+      ],
+      "designAesthetic": [
+        "Minimalist",
+        "Editorial"
+      ],
+      "wordAssociations": [
+        "Technical",
+        "Modern",
+        "Authoritative",
+        "Punchy/Bold"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Color Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Martina Plantijn",
+        "Timeless Sans"
+      ],
+      "siteStructure": [],
+      "domain": "exa.ai",
+      "id": "exa-exa-ai",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/exa-exa-ai.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:30Z"
+    },
+    {
+      "name": "Akai",
+      "url": "https://www.akai.run",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "HR Tech"
+      ],
+      "designAesthetic": [
+        "Dark Mode",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Technical",
+        "Modern",
+        "Dynamic",
+        "Premium"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Illustrations/Animations"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Geist"
+      ],
+      "siteStructure": [],
+      "domain": "akai.run",
+      "id": "akai-akai-run",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/akai-akai-run.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:36Z"
+    },
+    {
+      "name": "Traced",
+      "url": "https://traced.life",
+      "companyType": [
+        "B2C"
+      ],
+      "companyIndustry": [
+        "Healthcare"
+      ],
+      "designAesthetic": [
+        "Editorial",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Experiential",
+        "Premium",
+        "Natural",
+        "Editorial"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Photography Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Saans"
+      ],
+      "siteStructure": [],
+      "domain": "traced.life",
+      "id": "traced-traced-life",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/traced-traced-life.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:42Z"
+    },
+    {
+      "name": "Ethiack",
+      "url": "https://ethiack.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "Cybersecurity",
+        "AI"
+      ],
+      "designAesthetic": [
+        "Dark Mode"
+      ],
+      "wordAssociations": [
+        "Technical",
+        "Serious",
+        "Authoritative",
+        "Industrial"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Illustrations/Animations"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "FK Grotesk",
+        "FK Grotesk Mono"
+      ],
+      "siteStructure": [],
+      "domain": "ethiack.com",
+      "id": "ethiack-ethiack-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/ethiack-ethiack-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:48Z"
+    },
+    {
+      "name": "AgentMail",
+      "url": "https://www.agentmail.to",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "Dev Tools"
+      ],
+      "designAesthetic": [
+        "Dark Mode",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Technical",
+        "Modern",
+        "Dynamic",
+        "Punchy/Bold"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Illustrations/Animations"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "siteStructure": [],
+      "domain": "agentmail.to",
+      "id": "agentmail-agentmail-to",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/agentmail-agentmail-to.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:52Z"
+    },
+    {
+      "name": "Photon",
+      "url": "https://photon.codes",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "Dev Tools"
+      ],
+      "designAesthetic": [
+        "Dark Mode"
+      ],
+      "wordAssociations": [
+        "Modern",
+        "Technical",
+        "Dynamic",
+        "Trendy"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Gradient Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [
+          "Trustbar"
+        ],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "PolySans"
+      ],
+      "siteStructure": [],
+      "domain": "photon.codes",
+      "id": "photon-photon-codes",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/photon-photon-codes.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:43:57Z"
+    },
+    {
+      "name": "Polar",
+      "url": "https://polar.sh",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "FinTech",
+        "Dev Tools"
+      ],
+      "designAesthetic": [
+        "Dark Mode",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Modern",
+        "Technical",
+        "Subtle",
+        "Premium"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Data Visualization"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "PP Neue Montreal"
+      ],
+      "siteStructure": [],
+      "domain": "polar.sh",
+      "id": "polar-polar-sh",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/polar-polar-sh.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:44:00Z"
+    },
+    {
+      "name": "Remote",
+      "url": "https://remote.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "HR Tech"
+      ],
+      "designAesthetic": [],
+      "wordAssociations": [
+        "Punchy/Bold",
+        "Dynamic",
+        "Modern",
+        "Established"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Gradient Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": true,
+      "unconventional": false,
+      "typefaces": [
+        "Rotina"
+      ],
+      "siteStructure": [],
+      "domain": "remote.com",
+      "id": "remote-remote-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/remote-remote-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:44:03Z"
+    },
+    {
+      "name": "Amperos",
+      "url": "https://www.amperos.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "Healthcare",
+        "AI"
+      ],
+      "designAesthetic": [
+        "Editorial",
+        "Dark Mode"
+      ],
+      "wordAssociations": [
+        "Premium",
+        "Authoritative",
+        "Approachable",
+        "Editorial"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Photography Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [
+          "Trustbar"
+        ],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Reckless"
+      ],
+      "siteStructure": [],
+      "domain": "amperos.com",
+      "id": "amperos-amperos-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/amperos-amperos-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:44:07Z"
+    },
+    {
+      "name": "Agentcard",
+      "url": "https://agentcard.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "FinTech",
+        "AI"
+      ],
+      "designAesthetic": [
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Modern",
+        "Punchy/Bold",
+        "Trendy",
+        "Technical"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Color Usage",
+          "Loading Animation"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [],
+        "Pages": []
+      },
+      "industryLeader": false,
+      "unconventional": false,
+      "typefaces": [
+        "Neue Haas Grotesk Display Pro",
+        "Inter"
+      ],
+      "siteStructure": [],
+      "domain": "agentcard.com",
+      "id": "agentcard-agentcard-com",
+      "createdAt": "December 17, 2026 05:42 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/agentcard-agentcard-com.jpg",
+      "screenshotCapturedAt": "2026-12-17T17:44:13Z"
     }
   ]
 }
