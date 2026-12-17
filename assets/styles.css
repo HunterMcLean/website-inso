@@ -450,7 +450,7 @@ body.shared-album-mode .filter-bar { display: none; }
   border: 1px solid var(--border);
 }
 .card-thumb img { width: 100%; height: auto; display: block; }
-/* Motion thumbnail: the clip fades in over the still once it is actually playing */
+/* Motion thumbnail: plays on card hover/focus; fades in over the still once actually playing */
 .card-motion {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; object-position: top center;

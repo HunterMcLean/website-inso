@@ -854,14 +854,14 @@
 
   // ------- Motion thumbnails -------
   // Entries with a `video` get a muted looping clip (the site's loader / hero animation) layered
-  // over the still screenshot. The clip only downloads and plays while its card is on screen, and
-  // is skipped entirely for reduced-motion / data-saver users. The still stays underneath as the poster.
-  // (function declaration + uninitialised var on purpose: boot() renders before this point in the file runs)
+  // over the still screenshot. Nothing downloads or plays until the pointer (or keyboard focus)
+  // is on the card; it fades in over the still, and fades back out on leave. Skipped entirely for
+  // reduced-motion / data-saver users and touch-only input. The still stays underneath as the poster.
+  // (function declarations on purpose: boot() renders before this point in the file runs)
   function motionAllowed() {
     return !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) &&
            !(navigator.connection && navigator.connection.saveData);
   }
-  var motionObserver;
 
   function motionTag(e, cls) {
     if (!e.video || !motionAllowed()) return "";
@@ -869,24 +869,31 @@
   }
 
   function initCardMotion(root) {
-    if (motionObserver) { motionObserver.disconnect(); motionObserver = null; }
-    const vids = root.querySelectorAll("video.card-motion");
-    if (!vids.length || !("IntersectionObserver" in window)) return;
-    motionObserver = new IntersectionObserver(entries => {
-      entries.forEach(en => {
-        const v = en.target;
-        if (en.isIntersecting) {
-          if (!v.src) {
-            v.addEventListener("playing", () => v.classList.add("is-playing"), { once: true });
-            v.src = v.dataset.src;
-          }
+    // Cards are rebuilt on every render, so per-card listeners never stack up.
+    root.querySelectorAll("video.card-motion").forEach(v => {
+      const card = v.closest(".card");
+      if (!card) return;
+      let timer = null;
+      v.addEventListener("playing", () => v.classList.add("is-playing"));
+      const start = () => {
+        clearTimeout(timer);
+        // brief hover-intent delay so sweeping the mouse across the grid doesn't fetch every clip
+        timer = setTimeout(() => {
+          if (!v.src) v.src = v.dataset.src;
+          v.currentTime = 0;
           const p = v.play(); if (p && p.catch) p.catch(() => {});
-        } else {
-          v.pause();
-        }
-      });
-    }, { threshold: 0.4 });
-    vids.forEach(v => motionObserver.observe(v));
+        }, 90);
+      };
+      const stop = () => {
+        clearTimeout(timer);
+        v.classList.remove("is-playing");
+        v.pause();
+      };
+      card.addEventListener("pointerenter", e => { if (e.pointerType !== "touch") start(); });
+      card.addEventListener("pointerleave", stop);
+      card.addEventListener("focusin", start);
+      card.addEventListener("focusout", stop);
+    });
   }
 
   function render() {

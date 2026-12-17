@@ -174,7 +174,7 @@ If you ever edit `inspiration.json` by hand without using a script, you must re-
 - Filter bar: Design System Elements / Design Aesthetic / Word Association dropdowns + sort + clear
 - Grid of cards (12 per page) showing thumbnail + name + Industry tags + Word Association tags
 - Click a card → detail dialog with all tags, Visit Site button, Download Screenshot button
-- **Motion thumbnails**: entries with `video` get a muted looping `<video>` layered over the still. It loads and plays only while its card is >=40% on screen (IntersectionObserver in `initCardMotion`), pauses off screen, fades in once `playing` fires, and is skipped for `prefers-reduced-motion` / data-saver. The detail dialog plays the clip too. Sidebar Flags has a "Has motion" filter. Grid cards only — album cards and the edit table still show stills.
+- **Motion thumbnails**: entries with `video` get a muted looping `<video>` layered over the still. Nothing loads until the pointer enters the card (or it gets keyboard focus); `initCardMotion` waits ~90 ms (hover intent), sets `src`, restarts from 0 and plays, fades in once `playing` fires, and pauses + fades back to the still on leave. Skipped for `prefers-reduced-motion`, data-saver and touch pointers (touch users see the clip in the detail dialog, which autoplays it). Sidebar Flags has a "Has motion" filter. Grid cards only — album cards and the edit table still show stills.
 
 ### Edit mode (token-gated)
 
