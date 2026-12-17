@@ -27043,7 +27043,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/pylon-usepylon-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:42:48Z"
+      "screenshotCapturedAt": "2026-12-17T17:42:48Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Clusia",
@@ -27085,7 +27086,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/clusia-clusia-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:42:54Z"
+      "screenshotCapturedAt": "2026-12-17T17:42:54Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Sphere",
@@ -27129,7 +27131,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/sphere-getsphere-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:42:57Z"
+      "screenshotCapturedAt": "2026-12-17T17:42:57Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Zero",
@@ -27171,7 +27174,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/zero-zero-inc.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:04Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:04Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Vendredi Society",
@@ -27211,7 +27215,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/vendredi-society-vendredi-society-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:08Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:08Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Inflight",
@@ -27251,7 +27256,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/inflight-inflight-co.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:11Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:11Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "AskAiRank",
@@ -27292,7 +27298,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/askairank-askairank-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:15Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:15Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Paradev",
@@ -27331,7 +27338,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/paradev-paradev-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:18Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:18Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Sigma",
@@ -27370,7 +27378,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/sigma-sigmabrowser-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:22Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:22Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Pool",
@@ -27410,7 +27419,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/pool-poolmoney-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:24Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:24Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Exa",
@@ -27452,7 +27462,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/exa-exa-ai.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:30Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:30Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Akai",
@@ -27493,7 +27504,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/akai-akai-run.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:36Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:36Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Traced",
@@ -27533,7 +27545,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/traced-traced-life.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:42Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:42Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Ethiack",
@@ -27574,7 +27587,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/ethiack-ethiack-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:48Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:48Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "AgentMail",
@@ -27616,7 +27630,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/agentmail-agentmail-to.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:52Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:52Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Photon",
@@ -27658,7 +27673,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/photon-photon-codes.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:43:57Z"
+      "screenshotCapturedAt": "2026-12-17T17:43:57Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Polar",
@@ -27699,7 +27715,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/polar-polar-sh.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:44:00Z"
+      "screenshotCapturedAt": "2026-12-17T17:44:00Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Remote",
@@ -27736,7 +27753,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/remote-remote-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:44:03Z"
+      "screenshotCapturedAt": "2026-12-17T17:44:03Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Amperos",
@@ -27779,7 +27797,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/amperos-amperos-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:44:07Z"
+      "screenshotCapturedAt": "2026-12-17T17:44:07Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     },
     {
       "name": "Agentcard",
@@ -27821,7 +27840,8 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 17, 2026 05:42 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/agentcard-agentcard-com.jpg",
-      "screenshotCapturedAt": "2026-12-17T17:44:13Z"
+      "screenshotCapturedAt": "2026-12-17T17:44:13Z",
+      "screenshotUpdatedAt": "2026-12-17T17:45:16Z"
     }
   ]
 };
