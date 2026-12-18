@@ -40,3 +40,11 @@
   for = "/assets/screenshots/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Motion clips: without this Netlify serves max-age=0 and every hover pays a revalidation
+# round trip. A day is long enough to feel instant, short enough that a recaptured clip
+# (same filename) shows up the next day.
+[[headers]]
+  for = "/assets/motion/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

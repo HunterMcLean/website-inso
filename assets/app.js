@@ -853,46 +853,91 @@
   const EDIT_TABLE_PAGE_SIZE = 75;
 
   // ------- Motion thumbnails -------
-  // Entries with a `video` get a muted looping clip (the site's loader / hero animation) layered
-  // over the still screenshot. Nothing downloads or plays until the pointer (or keyboard focus)
-  // is on the card; it fades in over the still, and fades back out on leave. Skipped entirely for
-  // reduced-motion / data-saver users and touch-only input. The still stays underneath as the poster.
-  // (function declarations on purpose: boot() renders before this point in the file runs)
+  // Entries with a `video` get a muted clip (the site's loader / hero animation) layered over the
+  // still screenshot. Clips are prefetched quietly in the background (one at a time, after page
+  // load, only for cards near the viewport) so hover can start playback instantly. Hovering a card
+  // plays its clip once, start to finish, then it fades back to the still until hovered again.
+  // Only one card animates at a time. Skipped for reduced-motion / data-saver / touch pointers.
+  // (function declarations + var on purpose: boot() renders before this point in the file runs)
   function motionAllowed() {
     return !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) &&
            !(navigator.connection && navigator.connection.saveData);
   }
+  var motionPrefetchIO, motionQueue = [], motionBusy = false, motionActive = null;
 
   function motionTag(e, cls) {
     if (!e.video || !motionAllowed()) return "";
-    return `<video class="${cls}" data-src="${escapeHtml(e.video)}" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>`;
+    return `<video class="${cls}" data-src="${escapeHtml(e.video)}" muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video>`;
+  }
+
+  function motionLoad(v) {   // attach the source and resolve when it can play through (or fails / times out)
+    return new Promise(resolve => {
+      if (v.src) return resolve();
+      let done = false;
+      const fin = () => { if (!done) { done = true; resolve(); } };
+      v.addEventListener("canplaythrough", fin, { once: true });
+      v.addEventListener("error", fin, { once: true });
+      setTimeout(fin, 6000);
+      v.preload = "auto";
+      v.src = v.dataset.src;
+    });
+  }
+
+  function motionPump() {
+    if (motionBusy || !motionQueue.length) return;
+    motionBusy = true;
+    const v = motionQueue.shift();
+    motionLoad(v).then(() => { motionBusy = false; motionPump(); });
+  }
+
+  function motionStop(v) {   // back to the still, ready to replay from frame 0
+    v.classList.remove("is-playing");
+    v.pause();
+    setTimeout(() => { if (!v.classList.contains("is-playing")) { try { v.currentTime = 0; } catch (_) {} } }, 200);
+    if (motionActive === v) motionActive = null;
   }
 
   function initCardMotion(root) {
-    // Cards are rebuilt on every render, so per-card listeners never stack up.
-    root.querySelectorAll("video.card-motion").forEach(v => {
+    if (motionPrefetchIO) { motionPrefetchIO.disconnect(); motionPrefetchIO = null; }
+    motionQueue = [];
+    const vids = root.querySelectorAll("video.card-motion");
+    if (!vids.length) return;
+
+    // Background prefetch: only cards within ~1 screen, one clip at a time, once the page has settled.
+    if ("IntersectionObserver" in window) {
+      motionPrefetchIO = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (!en.isIntersecting) return;
+          motionPrefetchIO.unobserve(en.target);
+          motionQueue.push(en.target);
+        });
+        const kick = () => motionPump();
+        if ("requestIdleCallback" in window) requestIdleCallback(kick, { timeout: 1500 }); else setTimeout(kick, 400);
+      }, { rootMargin: "300px 0px" });
+      vids.forEach(v => motionPrefetchIO.observe(v));
+    }
+
+    vids.forEach(v => {
       const card = v.closest(".card");
       if (!card) return;
       let timer = null;
       v.addEventListener("playing", () => v.classList.add("is-playing"));
+      v.addEventListener("ended", () => motionStop(v));
       const start = () => {
         clearTimeout(timer);
-        // brief hover-intent delay so sweeping the mouse across the grid doesn't fetch every clip
-        timer = setTimeout(() => {
-          if (!v.src) v.src = v.dataset.src;
+        if (!v.paused && !v.ended) return;                // already mid-play: let it finish
+        timer = setTimeout(async () => {                  // short hover-intent delay
+          if (motionActive && motionActive !== v) motionStop(motionActive);   // one animation at a time
+          motionActive = v;
+          await motionLoad(v);                            // instant if the prefetch already got it
+          if (motionActive !== v) return;
           v.currentTime = 0;
-          const p = v.play(); if (p && p.catch) p.catch(() => {});
-        }, 90);
-      };
-      const stop = () => {
-        clearTimeout(timer);
-        v.classList.remove("is-playing");
-        v.pause();
+          const p = v.play(); if (p && p.catch) p.catch(() => motionStop(v));
+        }, 60);
       };
       card.addEventListener("pointerenter", e => { if (e.pointerType !== "touch") start(); });
-      card.addEventListener("pointerleave", stop);
+      card.addEventListener("pointerleave", () => clearTimeout(timer));   // leaving never cuts a running clip short
       card.addEventListener("focusin", start);
-      card.addEventListener("focusout", stop);
     });
   }
 
