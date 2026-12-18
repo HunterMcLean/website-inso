@@ -149,6 +149,8 @@ def main():
     ap.add_argument("--concurrency", type=int, default=2)
     ap.add_argument("--min-motion", type=float, default=0.6)
     ap.add_argument("--no-write", action="store_true")
+    ap.add_argument("--batch", type=int, default=24, help="sites per batch (bounds memory; each batch is saved before the next)")
+    ap.add_argument("--retry", action="store_true", help="with --all-missing, also redo sites previously judged static/failed")
     args = ap.parse_args()
 
     db = json.loads(DATA.read_text())
@@ -166,42 +168,55 @@ def main():
     if not targets:
         sys.exit("nothing to record")
 
-    frames_root = Path(tempfile.mkdtemp(prefix="motion-frames-"))
-    print(f"Recording {len(targets)} site(s), {args.seconds:g}s each, {args.concurrency} at a time...")
-    results = asyncio.run(main_async(targets, args, frames_root))
+    report_path = ROOT / "data" / "motion-report.json"
+    report = json.loads(report_path.read_text()) if report_path.exists() else {}
+    if args.all_missing and not args.retry:
+        # don't re-record sites already judged static / failed in an earlier run
+        targets = [e for e in targets if report.get(e["id"], {}).get("status") not in ("static", "failed")]
+        if not targets:
+            sys.exit("nothing to record (use --retry to redo static/failed ones)")
 
-    report, keep = {}, []
-    for entry_id, frames, err in results:
-        n, motion = build_clip(entry_id, frames, args, frames_root) if frames else (0, 0.0)
-        status = "ok" if n and motion >= args.min_motion else ("failed" if not n else "static")
-        report[entry_id] = {"status": status, "motion": round(motion, 2), "frames": len(frames), "error": err}
-        print(f"  {entry_id:46s} {status:7s} motion={motion:5.2f} raw_frames={len(frames)}" + (f" ERR {err}" if err else ""))
-        if status == "ok":
-            keep.append(entry_id)
+    print(f"Recording {len(targets)} site(s), {args.seconds:g}s each, {args.concurrency} at a time, batches of {args.batch}...")
+    by_id = {e["id"]: e for e in entries}
+    total_kept = 0
+    # Batches keep memory bounded (raw screencast frames are big) and make the run resumable:
+    # every batch is encoded and written to inspiration.json before the next one starts.
+    for bi in range(0, len(targets), args.batch):
+        chunk = targets[bi:bi + args.batch]
+        frames_root = Path(tempfile.mkdtemp(prefix="motion-frames-"))
+        print(f"\n== batch {bi // args.batch + 1}/{(len(targets) + args.batch - 1) // args.batch} ({len(chunk)} sites) ==", flush=True)
+        results = asyncio.run(main_async(chunk, args, frames_root))
 
-    if not keep:
-        sys.exit("no clips worth keeping")
-    # encode only the keepers
-    for d in list(frames_root.iterdir()):
-        if d.name not in keep:
-            shutil.rmtree(d)
-    OUT.mkdir(parents=True, exist_ok=True)
-    subprocess.run(["swift", str(ROOT / "scripts" / "encode_motion.swift"), str(frames_root), str(OUT),
-                    str(args.fps), str(args.mbps)], check=True)
-    shutil.rmtree(frames_root, ignore_errors=True)
+        keep = []
+        for entry_id, frames, err in results:
+            n, motion = build_clip(entry_id, frames, args, frames_root) if frames else (0, 0.0)
+            status = "ok" if n and motion >= args.min_motion else ("failed" if not n else "static")
+            report[entry_id] = {"status": status, "motion": round(motion, 2), "frames": len(frames), "error": err}
+            print(f"  {entry_id:46s} {status:7s} motion={motion:5.2f} raw_frames={len(frames)}" + (f" ERR {err}" if err else ""), flush=True)
+            if status == "ok":
+                keep.append(entry_id)
+        del results
 
-    if not args.no_write:
-        ts = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-        by_id = {e["id"]: e for e in entries}
-        for i in keep:
-            p = OUT / f"{i}.mp4"
-            if p.exists():
-                by_id[i]["video"] = f"assets/motion/{i}.mp4"
-                by_id[i]["videoCapturedAt"] = ts
-        DATA.write_text(json.dumps(db, indent=2, ensure_ascii=False))
-        subprocess.run(["node", str(ROOT / "scripts" / "build-inspiration-js.js")], check=True, cwd=ROOT)
-    (ROOT / "data" / "motion-report.json").write_text(json.dumps(report, indent=2))
-    print(f"\nKept {len(keep)}/{len(targets)} clips -> assets/motion/")
+        if keep:
+            for d in list(frames_root.iterdir()):   # encode only the keepers
+                if d.name not in keep:
+                    shutil.rmtree(d)
+            OUT.mkdir(parents=True, exist_ok=True)
+            subprocess.run(["swift", str(ROOT / "scripts" / "encode_motion.swift"), str(frames_root), str(OUT),
+                            str(args.fps), str(args.mbps)], check=True)
+            if not args.no_write:
+                ts = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+                for i in keep:
+                    if (OUT / f"{i}.mp4").exists():
+                        by_id[i]["video"] = f"assets/motion/{i}.mp4"
+                        by_id[i]["videoCapturedAt"] = ts
+                DATA.write_text(json.dumps(db, indent=2, ensure_ascii=False))
+                subprocess.run(["node", str(ROOT / "scripts" / "build-inspiration-js.js")], check=True, cwd=ROOT)
+            total_kept += len(keep)
+        shutil.rmtree(frames_root, ignore_errors=True)
+        report_path.write_text(json.dumps(report, indent=2))
+
+    print(f"\nKept {total_kept}/{len(targets)} clips -> assets/motion/")
 
 
 if __name__ == "__main__":

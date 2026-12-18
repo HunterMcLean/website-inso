@@ -177,7 +177,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:18Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:18Z",
+      "video": "assets/motion/pipe-technologies-pipe-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "workmade-workmade-com",
@@ -227,7 +229,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/workmade-workmade-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "walkie-talkie-walkie-talkie-io",
@@ -267,7 +271,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 1:22 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:29:17Z",
-      "screenshotUpdatedAt": "2026-04-28T21:29:17Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:17Z",
+      "video": "assets/motion/walkie-talkie-walkie-talkie-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "composer-composer-trade",
@@ -316,7 +322,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 1:27 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/composer-composer-trade.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "due-opendue-com",
@@ -363,7 +371,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 1:32 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/due-opendue-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "mercury-mercury-com",
@@ -414,7 +424,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/mercury-mercury-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "mymind-mymind-com",
@@ -462,7 +474,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:24Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:24Z",
+      "video": "assets/motion/mymind-mymind-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "studio-ai-studio-ai",
@@ -510,7 +524,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 1:47 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/studio-ai-studio-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "webimpact-webimpact-llc",
@@ -565,7 +581,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:26Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:26Z",
+      "video": "assets/motion/webimpact-webimpact-llc.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "stripe-sessions-stripesessions-com",
@@ -612,7 +630,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 1:57 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/stripe-sessions-stripesessions-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "labaton-keller-sucharow-labaton-com",
@@ -661,7 +681,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 1:59 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/labaton-keller-sucharow-labaton-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "cadro-cadro-com",
@@ -709,7 +731,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 2:02 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:29:31Z",
-      "screenshotUpdatedAt": "2026-04-28T21:29:31Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:31Z",
+      "video": "assets/motion/cadro-cadro-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "integrated-reasoning-integrated-reasoning-com",
@@ -753,7 +777,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 2:06 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:29:28Z",
-      "screenshotUpdatedAt": "2026-04-28T21:29:28Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:28Z",
+      "video": "assets/motion/integrated-reasoning-integrated-reasoning-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "talisman-gettalisman-com",
@@ -799,7 +825,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 2:09 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:29:34Z",
-      "screenshotUpdatedAt": "2026-04-28T21:29:34Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:34Z",
+      "video": "assets/motion/talisman-gettalisman-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "shardeum-shardeum-instawp-xyz",
@@ -903,7 +931,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:33Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:33Z",
+      "video": "assets/motion/panascais-panascais-net.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "significo-significo-com",
@@ -955,7 +985,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/significo-significo-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "feniix-feniix-co",
@@ -1058,7 +1090,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/bvectors-group-vectors-group-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "rew-technology-rewtechnology-com",
@@ -1112,7 +1146,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:36Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:36Z",
+      "video": "assets/motion/rew-technology-rewtechnology-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "shopify-winter-2024-shopify-com",
@@ -1164,7 +1200,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:41Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:41Z",
+      "video": "assets/motion/shopify-winter-2024-shopify-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "assemblio-assemblio-com",
@@ -1212,7 +1250,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 5:05 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/assemblio-assemblio-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "otofilm-otofilm-pl",
@@ -1260,7 +1300,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/otofilm-otofilm-pl.mp4",
+      "videoCapturedAt": "2026-12-18T20:16:37Z"
     },
     {
       "id": "bentoml-bentoml-com",
@@ -1410,7 +1452,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 5:15 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/ecopia-ecopiatech-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "woodcliffe-woodcliffe-ca",
@@ -1458,7 +1502,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 5:18 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/woodcliffe-woodcliffe-ca.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "hugo-hugoinc-com",
@@ -1505,7 +1551,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/hugo-hugoinc-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "wyse-meter-wysemeter-com",
@@ -1561,7 +1609,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 28, 2024 5:25 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:29:50Z",
-      "screenshotUpdatedAt": "2026-04-28T21:29:50Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:50Z",
+      "video": "assets/motion/wyse-meter-wysemeter-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "retool-retool-com",
@@ -1615,7 +1665,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/retool-retool-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "phunk-phunk-co-uk",
@@ -1723,7 +1775,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:55Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:55Z",
+      "video": "assets/motion/creativecue-creativecue-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "sketch-studios-sketchstudios-co-uk",
@@ -1773,7 +1827,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:54Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:54Z",
+      "video": "assets/motion/sketch-studios-sketchstudios-co-uk.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "happyops-happyops-com",
@@ -1826,7 +1882,9 @@ window.INSPIRATION_DATA = {
       "source": "notion-seed",
       "companySize": [
         "Agency"
-      ]
+      ],
+      "video": "assets/motion/happyops-happyops-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "outpost-outpost-design",
@@ -1882,7 +1940,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:30:00Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:00Z",
+      "video": "assets/motion/outpost-outpost-design.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "remote-remote-madebyburo-com",
@@ -1936,7 +1996,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:29:57Z"
+      "screenshotUpdatedAt": "2026-04-28T21:29:57Z",
+      "video": "assets/motion/remote-remote-madebyburo-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "ride-out-rideout-amsterdam",
@@ -1987,7 +2049,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/ride-out-rideout-amsterdam.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "milk-network-milknetwork-com",
@@ -2036,7 +2100,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/milk-network-milknetwork-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "synchrodogs-synchrodogs-com",
@@ -2087,7 +2153,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/synchrodogs-synchrodogs-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "dhn-dhnn-com",
@@ -2141,7 +2209,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:30:08Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:08Z",
+      "video": "assets/motion/dhn-dhnn-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "spendesk-spendesk-com",
@@ -2192,7 +2262,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/spendesk-spendesk-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "hashicorp-hashicorp-com",
@@ -2244,7 +2316,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/hashicorp-hashicorp-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "linear-linear-app",
@@ -2349,7 +2423,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/mixpanel-mixpanel-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "vercel-vercel-com",
@@ -2455,7 +2531,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/strut-strut-so.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "robinhood-robinhood-com",
@@ -2505,7 +2583,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/robinhood-robinhood-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "deso-deso-com",
@@ -2555,7 +2635,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 12:28 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/deso-deso-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:19:32Z"
     },
     {
       "id": "cosmos-cosmos-network",
@@ -2607,7 +2689,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 12:31 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/cosmos-cosmos-network.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "coinbase-coinbase-com",
@@ -2657,7 +2741,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/coinbase-coinbase-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "good-meat-goodmeat-co",
@@ -2702,7 +2788,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 12:36 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:22Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:22Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:22Z",
+      "video": "assets/motion/good-meat-goodmeat-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "eindhoven-design-district-eindhovendesigndistrict-com",
@@ -2753,7 +2841,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 1:07 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:23Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:23Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:23Z",
+      "video": "assets/motion/eindhoven-design-district-eindhovendesigndistrict-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "smalltribe-studio-smalltribe-studio",
@@ -2808,7 +2898,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:30:22Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:22Z",
+      "video": "assets/motion/smalltribe-studio-smalltribe-studio.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "gsap-gsap-com",
@@ -2860,7 +2952,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 1:12 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:26Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:26Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:26Z",
+      "video": "assets/motion/gsap-gsap-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "rudy-capital-rudy-capital",
@@ -2960,7 +3054,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/shape-madebyshape-co-uk.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "formastudio-for-ma-studio",
@@ -3013,7 +3109,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/formastudio-for-ma-studio.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "kairos-fund-kairosfund-io",
@@ -3062,7 +3160,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 1:22 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/kairos-fund-kairosfund-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "flow-party-joinflowparty-com",
@@ -3112,7 +3212,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 1:24 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/flow-party-joinflowparty-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "runaway-runway-com",
@@ -3169,7 +3271,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 1:58 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/runaway-runway-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "fabric-fabric-vc",
@@ -3221,7 +3325,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 2:00 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:33Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:33Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:33Z",
+      "video": "assets/motion/fabric-fabric-vc.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "openbook-openbook-im",
@@ -3270,7 +3376,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 2:52 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:33Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:33Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:33Z",
+      "video": "assets/motion/openbook-openbook-im.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "north-star-northstarpinball-com",
@@ -3320,7 +3428,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 2:55 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:39Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:39Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:39Z",
+      "video": "assets/motion/north-star-northstarpinball-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "market-vision-marketvision-ca",
@@ -3367,7 +3477,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 2:58 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/market-vision-marketvision-ca.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "pizzato-pizzatoits-it",
@@ -3466,7 +3578,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:30:38Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:38Z",
+      "video": "assets/motion/pixelmatters-10years-pixelmatters-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "brainstorm-brainstormtech-io",
@@ -3567,7 +3681,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:30:40Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:40Z",
+      "video": "assets/motion/rockmuse-rockmuse-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "trionn-trionn-com",
@@ -3616,7 +3732,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/trionn-trionn-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "zkpass-zkpass-org",
@@ -3665,7 +3783,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 3:38 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:41Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:41Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:41Z",
+      "video": "assets/motion/zkpass-zkpass-org.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "trona-tronaeast-com",
@@ -3768,7 +3888,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/relume-relume-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:22:17Z"
     },
     {
       "id": "vention-ventionteams-com",
@@ -3818,7 +3940,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 3:47 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/vention-ventionteams-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "readymag-readymag-com",
@@ -3866,7 +3990,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 3:50 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:30:50Z",
-      "screenshotUpdatedAt": "2026-04-28T21:30:50Z"
+      "screenshotUpdatedAt": "2026-04-28T21:30:50Z",
+      "video": "assets/motion/readymag-readymag-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "wegrow-wegrow-design",
@@ -3917,7 +4043,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/wegrow-wegrow-design.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "tailwind-tailwindui-com",
@@ -4021,7 +4149,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/kota-kota-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "popwork-pop-work",
@@ -4064,7 +4194,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 4:09 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/popwork-pop-work.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "tines-tines-com",
@@ -4110,7 +4242,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 4:12 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/tines-tines-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "column-column-com",
@@ -4161,7 +4295,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "March 29, 2024 4:14 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/column-column-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "flexe-flexe-com",
@@ -4315,7 +4451,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/twice-media-house-twicemediahouse-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "hotjar-hotjar-com",
@@ -4364,7 +4502,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/hotjar-hotjar-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "scale-scale-com",
@@ -4421,7 +4561,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/scale-scale-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "nuro-nuro-ai",
@@ -4529,7 +4671,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:31:07Z"
+      "screenshotUpdatedAt": "2026-04-28T21:31:07Z",
+      "video": "assets/motion/block-block-xyz.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "folk-folk-app",
@@ -4633,7 +4777,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 1, 2024 10:29 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/otterdev-otterdev-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "3coresec-3coresec-com",
@@ -4739,7 +4885,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/launchdarkly-launchdarkly-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "bambassadors-bambassadors-com",
@@ -4788,7 +4936,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 1, 2024 5:53 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/bambassadors-bambassadors-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "clickup-clickup-com",
@@ -4841,7 +4991,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/clickup-clickup-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "kive-kive-ai",
@@ -4889,7 +5041,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 1, 2024 6:37 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:31:23Z",
-      "screenshotUpdatedAt": "2026-04-28T21:31:23Z"
+      "screenshotUpdatedAt": "2026-04-28T21:31:23Z",
+      "video": "assets/motion/kive-kive-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "winden-winden-co",
@@ -5005,7 +5159,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/intercom-intercom-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:24:47Z"
     },
     {
       "id": "hyperactive-design-studio-hyperactive-studio",
@@ -5106,7 +5262,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 1, 2024 8:17 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/newpeace-newpeace-jp.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "metronome-metronome-com",
@@ -5161,7 +5319,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 1, 2024 8:33 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/metronome-metronome-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "quilter-quilter-ai",
@@ -5213,7 +5373,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 1, 2024 8:43 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/quilter-quilter-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "sprig-sprig-com",
@@ -5267,7 +5429,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:31:30Z"
+      "screenshotUpdatedAt": "2026-04-28T21:31:30Z",
+      "video": "assets/motion/sprig-sprig-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "alloy-alloy-com",
@@ -5321,7 +5485,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 2, 2024 11:05 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/alloy-alloy-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "moov-moov-io",
@@ -5379,7 +5545,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 2, 2024 11:09 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:31:34Z",
-      "screenshotUpdatedAt": "2026-04-28T21:31:34Z"
+      "screenshotUpdatedAt": "2026-04-28T21:31:34Z",
+      "video": "assets/motion/moov-moov-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "clerk-clerk-com",
@@ -5593,7 +5761,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/langchain-langchain-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "scratchpad-scratchpad-com",
@@ -5691,7 +5861,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 11:42 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/sardine-sardine-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "mindbloom-mindbloom-com",
@@ -5743,7 +5915,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 11:45 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/mindbloom-mindbloom-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "triple-whale-triplewhale-com",
@@ -5792,7 +5966,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 11:48 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/triple-whale-triplewhale-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "orum-orum-com",
@@ -5850,7 +6026,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 11:52 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/orum-orum-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "wrapbook-wrapbook-com",
@@ -5904,7 +6082,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 11:55 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/wrapbook-wrapbook-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "stash-stash-com",
@@ -5956,7 +6136,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/stash-stash-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "carta-carta-com",
@@ -6010,7 +6192,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/carta-carta-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "evernote-evernote-com",
@@ -6060,7 +6244,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:31:55Z"
+      "screenshotUpdatedAt": "2026-04-28T21:31:55Z",
+      "video": "assets/motion/evernote-evernote-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "greenhouse-greenhouse-com",
@@ -6113,7 +6299,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/greenhouse-greenhouse-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "shopify-shopify-com",
@@ -6170,7 +6358,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/shopify-shopify-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "unicorn-studio-unicorn-studio",
@@ -6214,7 +6404,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 2:51 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/unicorn-studio-unicorn-studio.mp4",
+      "videoCapturedAt": "2026-12-18T20:27:34Z"
     },
     {
       "id": "energy-park-energy-park-co-uk",
@@ -6328,7 +6520,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 2:57 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/rogo-data-rogodata-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "harness-vercel-harness-next-vercel-app",
@@ -6437,7 +6631,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 3:10 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/antimetal-antimetal-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "one-guard-oneg-org",
@@ -6534,7 +6730,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 3:18 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/pave-pave-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "1337-1337-org",
@@ -6578,7 +6776,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 3:22 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:08Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:08Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:08Z",
+      "video": "assets/motion/1337-1337-org.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "lightship-lightshiprv-com",
@@ -6637,7 +6837,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 3:27 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/lightship-lightshiprv-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "quantum-wallet-quantumwallet-tech",
@@ -6682,7 +6884,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 3:29 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/quantum-wallet-quantumwallet-tech.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "custo-custo-io",
@@ -6732,7 +6936,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 3:33 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:15Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:15Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:15Z",
+      "video": "assets/motion/custo-custo-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "qonto-qonto-com",
@@ -6787,7 +6993,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/qonto-qonto-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "flecto-flecto-io",
@@ -6892,7 +7100,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 3:57 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/para-para-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "trullion-trullion-com",
@@ -6947,7 +7157,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 4:01 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/trullion-trullion-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "profounders-capital-profounderscapital-com",
@@ -6997,7 +7209,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 4:04 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:17Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:17Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:17Z",
+      "video": "assets/motion/profounders-capital-profounderscapital-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "moon-mortgage-moonmortgage-io",
@@ -7161,7 +7375,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/checkout-com-checkout-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "flashform-flshfrm-com",
@@ -7216,7 +7432,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 4:21 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:26Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:26Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:26Z",
+      "video": "assets/motion/flashform-flshfrm-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "hydra-hydra-so",
@@ -7328,7 +7546,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 4:29 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/etherfuse-etherfuse-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "metadrop-metadrop-com",
@@ -7434,7 +7654,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 4:39 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/bequant-bequant-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "vercel-ship-events-vercel-com",
@@ -7544,7 +7766,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 9, 2024 4:50 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:33Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:33Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:33Z",
+      "video": "assets/motion/wope-wope-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:31:56Z"
     },
     {
       "id": "framer-framer-com",
@@ -7603,7 +7827,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/framer-framer-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "ventriloc-ventriloc-ca",
@@ -7715,7 +7941,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/figma-figma-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "bertch-capital-bertchcapital-com",
@@ -7769,7 +7997,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 12:57 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/bertch-capital-bertchcapital-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "stereolabs-stereolabs-com",
@@ -7821,7 +8051,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 1:01 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/stereolabs-stereolabs-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "joselow-associates-ajoselowpc-com",
@@ -7927,7 +8159,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/cash-app-cash-app.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "bolt-bolt-com",
@@ -8037,7 +8271,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 1:10 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/formless-formless-xyz.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "whimsical-whimsical-com",
@@ -8099,7 +8335,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/whimsical-whimsical-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "authkit-authkit-com",
@@ -8148,7 +8386,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 1:15 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:52Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:52Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:52Z",
+      "video": "assets/motion/authkit-authkit-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "brainsave-brainsave-ai",
@@ -8202,7 +8442,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 1:18 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:53Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:53Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:53Z",
+      "video": "assets/motion/brainsave-brainsave-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "koikreative-sanlitun-koikreative-com",
@@ -8293,7 +8535,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 1:31 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:33:00Z",
-      "screenshotUpdatedAt": "2026-04-28T21:33:00Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:00Z",
+      "video": "assets/motion/zaptech-zaptec-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "unifi-protocol-unifiprotocol-com",
@@ -8345,7 +8589,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 1:39 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:32:57Z",
-      "screenshotUpdatedAt": "2026-04-28T21:32:57Z"
+      "screenshotUpdatedAt": "2026-04-28T21:32:57Z",
+      "video": "assets/motion/unifi-protocol-unifiprotocol-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "siriusxm-media-siriusxmmedia-com",
@@ -8399,7 +8645,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:33:02Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:02Z",
+      "video": "assets/motion/siriusxm-media-siriusxmmedia-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "the-swaddle-theswaddle-com",
@@ -8443,7 +8691,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 1:47 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:33:02Z",
-      "screenshotUpdatedAt": "2026-04-28T21:33:02Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:02Z",
+      "video": "assets/motion/the-swaddle-theswaddle-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "whatsapp-whatsapp-com",
@@ -8494,7 +8744,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/whatsapp-whatsapp-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "spotify-web-player-webplayer-byspotify-com",
@@ -8585,7 +8837,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 4:01 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/jeff-koons-moon-phases-jeffkoonsmoonphases-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "webex-cisco-webex-com",
@@ -8692,7 +8946,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 4:06 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/enpower-trading-enpowertrading-co-za.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "catona-climate-catona-com",
@@ -8741,7 +8997,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 4:09 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:33:09Z",
-      "screenshotUpdatedAt": "2026-04-28T21:33:09Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:09Z",
+      "video": "assets/motion/catona-climate-catona-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:34:40Z"
     },
     {
       "id": "guild-guild-com",
@@ -8888,7 +9146,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 16, 2024 4:17 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:33:22Z",
-      "screenshotUpdatedAt": "2026-04-28T21:33:22Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:22Z",
+      "video": "assets/motion/current-current-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "bowery-bowery-co",
@@ -9041,7 +9301,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:33:30Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:30Z",
+      "video": "assets/motion/jams-basic-dept-jams-basicagency-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "flox-flox-dev",
@@ -9093,7 +9355,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 18, 2024 11:32 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/flox-flox-dev.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "culture-amp-cultureamp-com",
@@ -9146,7 +9410,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/culture-amp-cultureamp-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "sprout-social-sproutsocial-com",
@@ -9200,7 +9466,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/sprout-social-sproutsocial-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "monday-com-monday-com",
@@ -9252,7 +9520,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/monday-com-monday-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "zendesk-zendesk-com",
@@ -9304,7 +9574,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/zendesk-zendesk-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "gong-gong-io",
@@ -9354,7 +9626,9 @@ window.INSPIRATION_DATA = {
         "Enterprise"
       ],
       "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
-      "webstacksClient": true
+      "webstacksClient": true,
+      "video": "assets/motion/gong-gong-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "customer-io-customer-io",
@@ -9413,7 +9687,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/customer-io-customer-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "gitbook-gitbook-com",
@@ -9468,7 +9744,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/gitbook-gitbook-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "roblox-corp-roblox-com",
@@ -9516,7 +9794,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/roblox-corp-roblox-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "akaru-akaru-fr",
@@ -9572,7 +9852,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:33:49Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:49Z",
+      "video": "assets/motion/akaru-akaru-fr.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "ecofuture-ecofuture-global",
@@ -9792,7 +10074,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 26, 2024 11:45 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:33:52Z",
-      "screenshotUpdatedAt": "2026-04-28T21:33:52Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:52Z",
+      "video": "assets/motion/myne-myne-eco.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "quantum-stretch-quantumstretch-com",
@@ -9833,7 +10117,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 26, 2024 11:48 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:33:57Z",
-      "screenshotUpdatedAt": "2026-04-28T21:33:57Z"
+      "screenshotUpdatedAt": "2026-04-28T21:33:57Z",
+      "video": "assets/motion/quantum-stretch-quantumstretch-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "moxion-moxion-preprod-rejouice-io",
@@ -9888,7 +10174,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 26, 2024 11:50 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/moxion-moxion-preprod-rejouice-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "vucko-vucko-co",
@@ -9943,7 +10231,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/vucko-vucko-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "docusign-brand-brand-docusign-com",
@@ -9988,7 +10278,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/docusign-brand-brand-docusign-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "teenage-engineering-teenage-engineering",
@@ -10036,7 +10328,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 26, 2024 11:59 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/teenage-engineering-teenage-engineering.mp4",
+      "videoCapturedAt": "2026-12-18T20:37:45Z"
     },
     {
       "id": "better-stack-betterstack-com",
@@ -10184,7 +10478,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 29, 2024 5:28 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/superlist-superlist-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "kelvinzero-kzero-com",
@@ -10240,7 +10536,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 4:33 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/kelvinzero-kzero-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "axelar-axelar-network",
@@ -10295,7 +10593,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 4:38 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:13Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:13Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:13Z",
+      "video": "assets/motion/axelar-axelar-network.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "atlas-venture-atlasventure-com",
@@ -10343,7 +10643,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 4:46 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/atlas-venture-atlasventure-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "evoke-hr-evokehr-ca",
@@ -10388,7 +10690,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 4:51 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:10Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:10Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:10Z",
+      "video": "assets/motion/evoke-hr-evokehr-ca.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "user-interviews-userinterviews-com",
@@ -10439,7 +10743,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:34:16Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:16Z",
+      "video": "assets/motion/user-interviews-userinterviews-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "accern-accern-com",
@@ -10601,7 +10907,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 5:10 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/firststreet-firststreet-org.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "international-chamber-of-commerce-iccwbo-org",
@@ -10652,7 +10960,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 5:17 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:22Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:22Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:22Z",
+      "video": "assets/motion/international-chamber-of-commerce-iccwbo-org.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "astra-astrafi-com",
@@ -10709,7 +11019,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 5:47 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/astra-astrafi-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "plain-sight-ventures-plainsightventures-co",
@@ -10761,7 +11073,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 5:50 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:29Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:29Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:29Z",
+      "video": "assets/motion/plain-sight-ventures-plainsightventures-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "clyde-joinclyde-com",
@@ -10822,7 +11136,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 1, 2024 5:53 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/clyde-joinclyde-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "render-render-com",
@@ -10877,7 +11193,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 2, 2024 12:42 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/render-render-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "terzo-terzo-ai",
@@ -10926,7 +11244,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 2, 2024 12:50 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/terzo-terzo-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "evervault-evervault-com",
@@ -10980,7 +11300,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 2, 2024 12:53 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/evervault-evervault-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "increase-increase-com",
@@ -11027,7 +11349,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 2, 2024 1:03 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/increase-increase-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "supahub-supahub-com",
@@ -11079,7 +11403,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 8, 2024 4:30 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:37Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:37Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:37Z",
+      "video": "assets/motion/supahub-supahub-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "deel-deel-com",
@@ -11135,7 +11461,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/deel-deel-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "formcarry-formcarry-com",
@@ -11187,7 +11515,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 8, 2024 5:25 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:40Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:40Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:40Z",
+      "video": "assets/motion/formcarry-formcarry-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "payload-payloadcms-com",
@@ -11238,7 +11568,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 8, 2024 5:29 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/payload-payloadcms-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "mode-mode-com",
@@ -11292,7 +11624,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 8, 2024 5:32 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:44Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:44Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:44Z",
+      "video": "assets/motion/mode-mode-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:40:24Z"
     },
     {
       "id": "liveblock-liveblocks-io",
@@ -11400,7 +11734,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 8, 2024 5:45 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/reflect-reflect-app.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "angellist-angellist-com",
@@ -11458,7 +11794,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/angellist-angellist-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "dimension-dimension-dev",
@@ -11511,7 +11849,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 14, 2024 3:56 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:34:53Z",
-      "screenshotUpdatedAt": "2026-04-28T21:34:53Z"
+      "screenshotUpdatedAt": "2026-04-28T21:34:53Z",
+      "video": "assets/motion/dimension-dimension-dev.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "oura-ouraring-com",
@@ -11565,7 +11905,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/oura-ouraring-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "packsmith-packsmith-io",
@@ -11667,7 +12009,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 15, 2024 10:26 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/53w53-53w53-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "supa-stellar-supastellar-co",
@@ -11724,7 +12068,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 15, 2024 10:30 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/supa-stellar-supastellar-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "style-port-styleport-co-jp",
@@ -11779,7 +12125,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 15, 2024 10:33 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/style-port-styleport-co-jp.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "nord-quantique-nordquantique-ca",
@@ -11833,7 +12181,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 15, 2024 10:39 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/nord-quantique-nordquantique-ca.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "scepter-scepterwallet-com",
@@ -11882,7 +12232,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 15, 2024 10:41 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:35:01Z",
-      "screenshotUpdatedAt": "2026-04-28T21:35:01Z"
+      "screenshotUpdatedAt": "2026-04-28T21:35:01Z",
+      "video": "assets/motion/scepter-scepterwallet-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "tedy-tedy-app",
@@ -11931,7 +12283,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 17, 2024 5:22 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/tedy-tedy-app.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "canopy-canopyservicing-com",
@@ -12045,7 +12399,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 2, 2024 8:30 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/patch-patch-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "canvas-canvasapp-com",
@@ -12088,7 +12444,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 2, 2024 8:34 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/canvas-canvasapp-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "daylight-computers-daylightcomputer-com",
@@ -12136,7 +12494,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 2, 2024 8:37 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:35:13Z",
-      "screenshotUpdatedAt": "2026-04-28T21:35:13Z"
+      "screenshotUpdatedAt": "2026-04-28T21:35:13Z",
+      "video": "assets/motion/daylight-computers-daylightcomputer-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "fruitful-fruitful-com",
@@ -12190,7 +12550,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 2, 2024 8:39 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/fruitful-fruitful-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "superpower-superpower-com",
@@ -12242,7 +12604,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 2, 2024 8:41 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/superpower-superpower-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "token-token-com",
@@ -12298,7 +12662,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 2, 2024 8:44 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/token-token-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "propbinder-propbinder-com",
@@ -12353,7 +12719,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 2, 2024 8:52 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/propbinder-propbinder-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "neon-neon-tech",
@@ -12520,7 +12888,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 3, 2024 12:34 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/pachama-pachama-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:43:06Z"
     },
     {
       "id": "clearbit-clearbit-com",
@@ -12728,7 +13098,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:19 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:35:31Z",
-      "screenshotUpdatedAt": "2026-04-28T21:35:31Z"
+      "screenshotUpdatedAt": "2026-04-28T21:35:31Z",
+      "video": "assets/motion/huly-huly-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "attio-attio-com",
@@ -12780,7 +13152,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:26 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/attio-attio-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "cake-equity-cakeequity-com",
@@ -12836,7 +13210,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:34 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/cake-equity-cakeequity-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "q-industrial-q-industrial-com",
@@ -12890,7 +13266,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:37 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:35:40Z",
-      "screenshotUpdatedAt": "2026-04-28T21:35:40Z"
+      "screenshotUpdatedAt": "2026-04-28T21:35:40Z",
+      "video": "assets/motion/q-industrial-q-industrial-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "eci-eci-io",
@@ -12939,7 +13317,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:40 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:35:41Z",
-      "screenshotUpdatedAt": "2026-04-28T21:35:41Z"
+      "screenshotUpdatedAt": "2026-04-28T21:35:41Z",
+      "video": "assets/motion/eci-eci-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "crayo-crayo-ai",
@@ -12998,7 +13378,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:43 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/crayo-crayo-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "modernloop-modernloop-com",
@@ -13055,7 +13437,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:46 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/modernloop-modernloop-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "hinge-hinge-co",
@@ -13106,7 +13490,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/hinge-hinge-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "mercu-mercu-com",
@@ -13217,7 +13603,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 8:59 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/drive-capital-drivecapital-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "flow-justgowiththeflow-com",
@@ -13267,7 +13655,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 9:02 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/flow-justgowiththeflow-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "cloaked-cloaked-com",
@@ -13321,7 +13711,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 16, 2024 11:09 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/cloaked-cloaked-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "depoly-depoly-co",
@@ -13382,7 +13774,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 26, 2024 4:41 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:35:47Z",
-      "screenshotUpdatedAt": "2026-04-28T21:35:47Z"
+      "screenshotUpdatedAt": "2026-04-28T21:35:47Z",
+      "video": "assets/motion/depoly-depoly-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "cedro-cedroweb3-ai",
@@ -13489,7 +13883,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 26, 2024 4:49 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:35:53Z",
-      "screenshotUpdatedAt": "2026-04-28T21:35:53Z"
+      "screenshotUpdatedAt": "2026-04-28T21:35:53Z",
+      "video": "assets/motion/patch-thepatchsystem-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "radioradio-radioradio-radio",
@@ -13538,7 +13934,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 26, 2024 10:53 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/radioradio-radioradio-radio.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "erthos-planeterthos-com",
@@ -13597,7 +13995,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 1, 2024 12:21 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/erthos-planeterthos-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "mellow-mellow-io",
@@ -13645,7 +14045,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 1, 2024 12:24 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/mellow-mellow-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "prism-prism-on-tokyo",
@@ -13700,7 +14102,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/prism-prism-on-tokyo.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "design-education-series-by-obys-des-obys-agency",
@@ -13757,7 +14161,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/design-education-series-by-obys-des-obys-agency.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "heid-heid-webflow-io",
@@ -13812,7 +14218,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:36:01Z"
+      "screenshotUpdatedAt": "2026-04-28T21:36:01Z",
+      "video": "assets/motion/heid-heid-webflow-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "techspeed-techspeed-com",
@@ -13873,7 +14281,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/techspeed-techspeed-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:45:50Z"
     },
     {
       "id": "heva-health-hevahealth-com",
@@ -13928,7 +14338,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 1, 2024 5:55 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/heva-health-hevahealth-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "ramp-ramp-com",
@@ -13985,7 +14397,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/ramp-ramp-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "ramp-travel-ramp-com",
@@ -14042,7 +14456,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:36:10Z"
+      "screenshotUpdatedAt": "2026-04-28T21:36:10Z",
+      "video": "assets/motion/ramp-travel-ramp-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "hiro-hiro-so",
@@ -14251,7 +14667,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 2, 2024 4:58 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:36:17Z",
-      "screenshotUpdatedAt": "2026-04-28T21:36:17Z"
+      "screenshotUpdatedAt": "2026-04-28T21:36:17Z",
+      "video": "assets/motion/nif-nif-fund.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "codex-codex-io",
@@ -14307,7 +14725,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 2, 2024 5:01 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/codex-codex-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "digital-mosaik-digitalmosaik-com",
@@ -14363,7 +14783,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/digital-mosaik-digitalmosaik-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "rendezvous-myrendezvous-ca",
@@ -14465,7 +14887,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 2, 2024 5:11 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/ctrl-ctrl-xyz.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "intrepid-intrepidautomation-com",
@@ -14519,7 +14943,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 2, 2024 5:14 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:36:32Z",
-      "screenshotUpdatedAt": "2026-04-28T21:36:32Z"
+      "screenshotUpdatedAt": "2026-04-28T21:36:32Z",
+      "video": "assets/motion/intrepid-intrepidautomation-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "buzzabout-buzzabout-ai",
@@ -14570,7 +14996,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 4, 2024 10:52 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/buzzabout-buzzabout-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "cycle-cycle-app",
@@ -14678,7 +15106,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 4, 2024 11:01 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:36:40Z",
-      "screenshotUpdatedAt": "2026-04-28T21:36:40Z"
+      "screenshotUpdatedAt": "2026-04-28T21:36:40Z",
+      "video": "assets/motion/bindplane-fka-observ-iq-observiq-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "channeled-withchanneled-com",
@@ -14778,7 +15208,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:36:42Z"
+      "screenshotUpdatedAt": "2026-04-28T21:36:42Z",
+      "video": "assets/motion/lowe-s-innovation-lab-lowesinnovationlabs-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "lyssna-lyssna-com",
@@ -14837,7 +15269,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/lyssna-lyssna-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "tripadvisor-brandswetravelwith-tripadvisor-com",
@@ -14889,7 +15323,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/tripadvisor-brandswetravelwith-tripadvisor-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "breaking-breaking-com",
@@ -14945,7 +15381,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 26, 2024 1:05 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/breaking-breaking-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "outloud-breaking-com",
@@ -15003,7 +15441,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 26, 2024 1:08 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/outloud-breaking-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "the-food-truck-club-defoodtruckclub-nl",
@@ -15062,7 +15502,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 26, 2024 1:10 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/the-food-truck-club-defoodtruckclub-nl.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "eppo-geteppo-com",
@@ -15119,7 +15561,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/eppo-geteppo-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:48:56Z"
     },
     {
       "id": "oval-real-estate-ovalrealestate-com",
@@ -15218,7 +15662,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/openphone-openphone-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "arc-search-arc-net",
@@ -15323,7 +15769,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 29, 2024 9:04 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/fitonist-fitonist-app-webflow-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "butter-insurance-butterinsurance-com-au",
@@ -15374,7 +15822,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 29, 2024 9:06 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:04Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:04Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:04Z",
+      "video": "assets/motion/butter-insurance-butterinsurance-com-au.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "zodio-custody-zodia-custody-com",
@@ -15429,7 +15879,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "September 2, 2024 3:12 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:05Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:05Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:05Z",
+      "video": "assets/motion/zodio-custody-zodia-custody-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "leya-law-leya-law",
@@ -15479,7 +15931,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "September 2, 2024 3:28 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/leya-law-leya-law.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "webisoft-webisoft-com",
@@ -15536,7 +15990,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/webisoft-webisoft-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "loop-returns-loopreturns-com",
@@ -15594,7 +16050,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "September 9, 2024 11:02 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/loop-returns-loopreturns-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "aave-aave-com",
@@ -15646,7 +16104,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "September 9, 2024 11:06 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/aave-aave-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "retool-rebranded-oct-2024-retool-com",
@@ -15700,7 +16160,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/retool-rebranded-oct-2024-retool-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "cloudbees-cloudbees-com",
@@ -15750,7 +16212,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/cloudbees-cloudbees-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "surfe-surfe-com",
@@ -15864,7 +16328,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 10, 2024 4:24 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/hex-hex-tech.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "routable-routable-com",
@@ -15920,7 +16386,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 10, 2024 4:27 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/routable-routable-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "oddit-oddit-co",
@@ -15975,7 +16443,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 10, 2024 5:17 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:28Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:28Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:28Z",
+      "video": "assets/motion/oddit-oddit-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "cape-cape-co",
@@ -16030,7 +16500,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 10, 2024 5:21 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/cape-cape-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "dora-dora-run",
@@ -16141,7 +16613,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 15, 2024 5:53 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/palette-palette-supply.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "steep-steep-app",
@@ -16194,7 +16668,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 15, 2024 5:55 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:33Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:33Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:33Z",
+      "video": "assets/motion/steep-steep-app.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "stripe-dev-stripe-dev",
@@ -16248,7 +16724,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 15, 2024 6:02 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/stripe-dev-stripe-dev.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "sound-ethics-soundethics-org",
@@ -16306,7 +16784,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 15, 2024 6:07 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:32Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:32Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:32Z",
+      "video": "assets/motion/sound-ethics-soundethics-org.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "opencall-ai-opencall-ai",
@@ -16363,7 +16843,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "October 15, 2024 6:15 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:39Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:39Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:39Z",
+      "video": "assets/motion/opencall-ai-opencall-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "treebula-treebula-com",
@@ -16391,7 +16873,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "January 30, 2025 11:20 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/treebula-treebula-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "circle-circle-so",
@@ -16419,7 +16903,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "January 30, 2025 11:22 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/circle-circle-so.mp4",
+      "videoCapturedAt": "2026-12-18T20:51:36Z"
     },
     {
       "id": "warp-warp-dev",
@@ -16485,7 +16971,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "January 30, 2025 12:22 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/popcorn-popcorn-space.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "peek-insights-peekinsights-co",
@@ -16512,7 +17000,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "January 30, 2025 12:38 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:42Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:42Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:42Z",
+      "video": "assets/motion/peek-insights-peekinsights-co.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "better-off-betteroff-studio",
@@ -16544,7 +17034,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/better-off-betteroff-studio.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "peers-peers-solutions",
@@ -16573,7 +17065,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "January 30, 2025 12:58 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:42Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:42Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:42Z",
+      "video": "assets/motion/peers-peers-solutions.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "nzero-nzero-com",
@@ -16603,7 +17097,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "January 30, 2025 1:20 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/nzero-nzero-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "succinct-succinct-xyz",
@@ -16632,7 +17128,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "January 30, 2025 1:22 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:45Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:45Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:45Z",
+      "video": "assets/motion/succinct-succinct-xyz.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "cartesia-sonic-cartesia-ai",
@@ -16693,7 +17191,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "February 1, 2025 4:51 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:46Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:46Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:46Z",
+      "video": "assets/motion/https-social-impact-capital-com-ocial-impact-capital-social-impact-capital-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "frosty-pop-frostypop-com",
@@ -16725,7 +17225,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/frosty-pop-frostypop-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "aker-akercompanies-com",
@@ -16755,7 +17257,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "February 1, 2025 4:55 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/aker-akercompanies-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "tola-usetola-com",
@@ -16900,7 +17404,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/databricks-databricks-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "zembula-zembula-com",
@@ -16935,7 +17441,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "February 1, 2025 5:05 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:37:59Z",
-      "screenshotUpdatedAt": "2026-04-28T21:37:59Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:59Z",
+      "video": "assets/motion/zembula-zembula-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "avancio-avancio-com",
@@ -16970,7 +17478,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "February 1, 2025 5:06 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/avancio-avancio-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "uplink-uplink-itsoffbrand-com",
@@ -17010,7 +17520,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:37:57Z"
+      "screenshotUpdatedAt": "2026-04-28T21:37:57Z",
+      "video": "assets/motion/uplink-uplink-itsoffbrand-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "jamie-meetjamie-ai",
@@ -17045,7 +17557,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "February 1, 2025 5:10 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/jamie-meetjamie-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "modal-modal-com",
@@ -17175,7 +17689,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/jasper-jasper-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "portal-gaming-portalgaming-com",
@@ -17208,7 +17724,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "February 1, 2025 5:20 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/portal-gaming-portalgaming-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "rayon-rayon-design",
@@ -17246,7 +17764,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:38:11Z"
+      "screenshotUpdatedAt": "2026-04-28T21:38:11Z",
+      "video": "assets/motion/rayon-rayon-design.mp4",
+      "videoCapturedAt": "2026-12-18T20:53:53Z"
     },
     {
       "id": "aria-helloaria-eu",
@@ -17317,7 +17837,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "February 1, 2025 5:23 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/surge-ai-surgehq-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "dragongc-dragongc-com",
@@ -17356,7 +17878,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/dragongc-dragongc-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "folk-folk-app",
@@ -17400,7 +17924,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/folk-folk-app.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "endex-endex-ai",
@@ -17442,7 +17968,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 4, 2025 3:56 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/endex-endex-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "adora-adora-so",
@@ -17564,7 +18092,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 4, 2025 4:01 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:38:26Z",
-      "screenshotUpdatedAt": "2026-04-28T21:38:26Z"
+      "screenshotUpdatedAt": "2026-04-28T21:38:26Z",
+      "video": "assets/motion/amplemarket-amplemarket-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "buddy-works-buddy-works",
@@ -17686,7 +18216,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 4, 2025 4:07 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T00:17:57Z",
-      "screenshotUpdatedAt": "2026-04-28T00:17:57Z"
+      "screenshotUpdatedAt": "2026-04-28T00:17:57Z",
+      "video": "assets/motion/stacker-stackerhq-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "spark-advisors-sparkadvisors-com",
@@ -17727,7 +18259,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 4, 2025 4:08 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/spark-advisors-sparkadvisors-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "incident-io-incident-io",
@@ -17850,7 +18384,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 4, 2025 4:14 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/localyzer-localyzer-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "v7-labs-v7labs-com",
@@ -17894,7 +18430,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/v7-labs-v7labs-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "runway-runwayml-com",
@@ -17938,7 +18476,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/runway-runwayml-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "invertase-invertase-io",
@@ -17979,7 +18519,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:38:40Z"
+      "screenshotUpdatedAt": "2026-04-28T21:38:40Z",
+      "video": "assets/motion/invertase-invertase-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "twelvelabs-twelvelabs-io",
@@ -18020,7 +18562,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 17, 2025 12:40 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/twelvelabs-twelvelabs-io.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "micro-micro-so",
@@ -18165,7 +18709,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/human-voice-over-humanvoiceover-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "drewl-drewl-com",
@@ -18219,7 +18765,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:38:49Z"
+      "screenshotUpdatedAt": "2026-04-28T21:38:49Z",
+      "video": "assets/motion/drewl-drewl-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "shopify-editions-summer-25-shopify-com",
@@ -18273,7 +18821,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/shopify-editions-summer-25-shopify-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:56:30Z"
     },
     {
       "id": "origin-useorigin-com",
@@ -18326,7 +18876,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 27, 2025 12:07 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/origin-useorigin-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "revolut-revolut-com",
@@ -18382,7 +18934,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/revolut-revolut-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "inkwell-inkwell-tech",
@@ -18432,7 +18986,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 27, 2025 5:27 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:38:58Z",
-      "screenshotUpdatedAt": "2026-04-28T21:38:58Z"
+      "screenshotUpdatedAt": "2026-04-28T21:38:58Z",
+      "video": "assets/motion/inkwell-inkwell-tech.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "eislab-eis-lab-de",
@@ -18540,7 +19096,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 27, 2025 5:31 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/primeasia-primeasialeather-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "hyperbolic-hyperbolic-studiofreight-com",
@@ -18594,7 +19152,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 27, 2025 5:34 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/hyperbolic-hyperbolic-studiofreight-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "deepjudge-deepjudge-ai",
@@ -18651,7 +19211,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 12, 2025 9:30 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/deepjudge-deepjudge-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "gynger-gynger-io",
@@ -18749,7 +19311,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 12, 2025 9:33 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/realm-withrealm-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "giga-energy-gigaenergy-com",
@@ -18801,7 +19365,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 12, 2025 9:35 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/giga-energy-gigaenergy-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "windsurf-windsurf-com",
@@ -18855,7 +19421,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/windsurf-windsurf-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "adaline-adaline-ai",
@@ -18911,7 +19479,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 14, 2025 12:57 PM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/adaline-adaline-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "perplexity-perplexity-ai",
@@ -18970,7 +19540,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/perplexity-perplexity-ai.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "rainmaker-rainmaker-com",
@@ -19026,7 +19598,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 14, 2025 9:16 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:39:16Z",
-      "screenshotUpdatedAt": "2026-04-28T21:39:16Z"
+      "screenshotUpdatedAt": "2026-04-28T21:39:16Z",
+      "video": "assets/motion/rainmaker-rainmaker-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "fey-fey-com",
@@ -19138,7 +19712,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 14, 2025 9:17 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-04-28T21:39:18Z",
-      "screenshotUpdatedAt": "2026-04-28T21:39:18Z"
+      "screenshotUpdatedAt": "2026-04-28T21:39:18Z",
+      "video": "assets/motion/pampam-pampam-city.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "say-briefly-saybriefly-com",
@@ -19191,7 +19767,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 14, 2025 9:18 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/say-briefly-saybriefly-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "wa-solutions-wasolutions-com",
@@ -19249,7 +19827,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Agency"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/wa-solutions-wasolutions-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "portal-systems-portalsystems-space",
@@ -19302,7 +19882,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 14, 2025 10:05 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/portal-systems-portalsystems-space.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "smart-airport-systems-smart-airport-systems-com",
@@ -19355,7 +19937,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 14, 2025 10:07 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/smart-airport-systems-smart-airport-systems-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "terminal-industries-terminal-industries-com",
@@ -19410,7 +19994,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 14, 2025 10:27 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/terminal-industries-terminal-industries-com.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "virya-energy-virya-energy-com",
@@ -19518,7 +20104,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "August 14, 2025 10:28 AM",
       "source": "notion-seed",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/patio-patio-so.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "normative-figma",
@@ -19558,7 +20146,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/normative-figma.mp4",
+      "videoCapturedAt": "2026-12-18T20:59:09Z"
     },
     {
       "id": "duna-figma",
@@ -19597,7 +20187,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:39:33Z"
+      "screenshotUpdatedAt": "2026-04-28T21:39:33Z",
+      "video": "assets/motion/duna-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "zoox-figma",
@@ -19640,7 +20232,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/zoox-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "superhuman-figma",
@@ -19681,7 +20275,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/superhuman-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "bird-figma",
@@ -19720,7 +20316,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/bird-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "cake-figma",
@@ -19757,7 +20355,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/cake-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "gradient-labs-figma",
@@ -19832,7 +20432,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-04-28T21:39:45Z",
-      "screenshotUpdatedAt": "2026-04-28T21:39:45Z"
+      "screenshotUpdatedAt": "2026-04-28T21:39:45Z",
+      "video": "assets/motion/opencall-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "okta-figma",
@@ -19873,7 +20475,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/okta-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "lattice-figma",
@@ -19913,7 +20517,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/lattice-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "airtable-figma",
@@ -20028,7 +20634,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/going-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "handshake-figma",
@@ -20068,7 +20676,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/handshake-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "deepnote-figma",
@@ -20146,7 +20756,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/rollups-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "zapier-figma",
@@ -20187,7 +20799,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/zapier-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "vanta-figma",
@@ -20227,7 +20841,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/vanta-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "factory-ai-figma",
@@ -20269,7 +20885,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/factory-ai-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "palantir-figma",
@@ -20311,7 +20929,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/palantir-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "miter-figma",
@@ -20387,7 +21007,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/linktree-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:01:48Z"
     },
     {
       "id": "braze-figma",
@@ -20544,7 +21166,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/v7-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "deezer-figma",
@@ -20585,7 +21209,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:40:14Z"
+      "screenshotUpdatedAt": "2026-04-28T21:40:14Z",
+      "video": "assets/motion/deezer-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "cursor-figma",
@@ -20706,7 +21332,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/front-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "rogo-figma",
@@ -20743,7 +21371,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/rogo-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "mongodb-figma",
@@ -20783,7 +21413,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/mongodb-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "sana-labs-figma",
@@ -20825,7 +21457,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/sana-labs-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "wise-business-figma",
@@ -20866,7 +21500,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:40:27Z"
+      "screenshotUpdatedAt": "2026-04-28T21:40:27Z",
+      "video": "assets/motion/wise-business-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "justworks-figma",
@@ -20944,7 +21580,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/headroom-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "profounders-figma",
@@ -21021,7 +21659,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/outseta-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "chargetrip-figma",
@@ -21058,7 +21698,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-04-28T21:40:31Z",
-      "screenshotUpdatedAt": "2026-04-28T21:40:31Z"
+      "screenshotUpdatedAt": "2026-04-28T21:40:31Z",
+      "video": "assets/motion/chargetrip-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "mues-ai-figma",
@@ -21132,7 +21774,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/zeroheight-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "paypal-figma",
@@ -21212,7 +21856,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/basedash-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "northlane-figma",
@@ -21289,7 +21935,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/cohere-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "mural-figma",
@@ -21329,7 +21977,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:40:42Z"
+      "screenshotUpdatedAt": "2026-04-28T21:40:42Z",
+      "video": "assets/motion/mural-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "clay-figma",
@@ -21370,7 +22020,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/clay-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "toggl-figma",
@@ -21410,7 +22062,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/toggl-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:04:29Z"
     },
     {
       "id": "cloudflare-workers-figma",
@@ -21491,7 +22145,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/public-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "ada-figma",
@@ -21531,7 +22187,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/ada-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "cartesia-figma",
@@ -21613,7 +22271,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/miro-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "smartersociety-figma",
@@ -21650,7 +22310,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-04-28T21:40:56Z",
-      "screenshotUpdatedAt": "2026-04-28T21:40:56Z"
+      "screenshotUpdatedAt": "2026-04-28T21:40:56Z",
+      "video": "assets/motion/smartersociety-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "outchat-ai-figma",
@@ -21729,7 +22391,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-04-28T21:40:56Z"
+      "screenshotUpdatedAt": "2026-04-28T21:40:56Z",
+      "video": "assets/motion/stripe-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "calendly-figma",
@@ -21889,7 +22553,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/labaton-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "gong-webstacks-figma",
@@ -21931,7 +22597,9 @@ window.INSPIRATION_DATA = {
         "Enterprise"
       ],
       "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
-      "webstacksClient": true
+      "webstacksClient": true,
+      "video": "assets/motion/gong-webstacks-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "dysrupt-figma",
@@ -22006,7 +22674,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/chilipiper-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "tars-figma",
@@ -22043,7 +22713,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/tars-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "prismatic-figma",
@@ -22081,7 +22753,9 @@ window.INSPIRATION_DATA = {
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
       "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
-      "webstacksClient": true
+      "webstacksClient": true,
+      "video": "assets/motion/prismatic-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "quicknote-figma",
@@ -22154,7 +22828,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/wonder-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "rox-figma",
@@ -22192,7 +22868,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/rox-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "speakeasy-figma",
@@ -22269,7 +22947,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-04-28T21:41:15Z",
-      "screenshotUpdatedAt": "2026-04-28T21:41:15Z"
+      "screenshotUpdatedAt": "2026-04-28T21:41:15Z",
+      "video": "assets/motion/telescope-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "legora-figma",
@@ -22312,7 +22992,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/legora-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "reducto-figma",
@@ -22395,7 +23077,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-04-28T21:41:19Z",
-      "screenshotUpdatedAt": "2026-04-28T21:41:19Z"
+      "screenshotUpdatedAt": "2026-04-28T21:41:19Z",
+      "video": "assets/motion/pipe-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:07:46Z"
     },
     {
       "id": "fin-figma",
@@ -22441,7 +23125,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/fin-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "perk-figma",
@@ -22479,7 +23165,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/perk-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "base-figma",
@@ -22517,7 +23205,9 @@ window.INSPIRATION_DATA = {
       "source": "figma-export",
       "scoredAt": "2026-04-27T17:27:16Z",
       "screenshotCapturedAt": "2026-06-01T15:06:35Z",
-      "screenshotUpdatedAt": "2026-06-01T15:06:35Z"
+      "screenshotUpdatedAt": "2026-06-01T15:06:35Z",
+      "video": "assets/motion/base-figma.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Gradial",
@@ -22566,7 +23256,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "screenshot": "assets/screenshots/gradial-gradial-com.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/gradial-gradial-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "cresta-cresta-com",
@@ -22620,7 +23312,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/cresta-cresta-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "harvest-getharvest-com",
@@ -22675,7 +23369,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/harvest-getharvest-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "mistral-mistral-ai",
@@ -22725,7 +23421,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/mistral-mistral-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "integratedbio-integratedbio-com",
@@ -22816,7 +23514,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "2026-04-27T22:11:23Z",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/bricx-bricxlabs-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "osome-osome-com",
@@ -22861,7 +23561,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "2026-04-27T22:11:23Z",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/osome-osome-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "scotchpos-scotchpos-com",
@@ -22907,7 +23609,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "2026-04-27T22:11:23Z",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/scotchpos-scotchpos-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "poly-poly-app",
@@ -22954,7 +23658,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "2026-04-27T22:11:23Z",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/poly-poly-app.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "drata-drata-com",
@@ -23007,7 +23713,9 @@ window.INSPIRATION_DATA = {
         "Enterprise"
       ],
       "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
-      "webstacksClient": true
+      "webstacksClient": true,
+      "video": "assets/motion/drata-drata-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "id": "datum-datum-xyz",
@@ -23050,7 +23758,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "April 27, 2026 10:27 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/datum-datum-xyz.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Era",
@@ -23090,7 +23800,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/era-era-app.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "David AI",
@@ -23130,7 +23842,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-04-29T01:24:20Z"
+      "screenshotUpdatedAt": "2026-04-29T01:24:20Z",
+      "video": "assets/motion/david-ai-withdavid-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Hume AI",
@@ -23167,7 +23881,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "April 29, 2026 01:24 AM",
       "screenshot": "assets/screenshots/hume-ai-hume-ai.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/hume-ai-hume-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Peec AI",
@@ -23206,7 +23922,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/peec-ai-peec-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Solidroad",
@@ -23247,7 +23965,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/solidroad-solidroad-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Radial",
@@ -23286,7 +24006,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/radial-meetradial-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Quin",
@@ -23325,7 +24047,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/quin-heyquin-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Multi",
@@ -23364,7 +24088,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-04-29T01:24:46Z"
+      "screenshotUpdatedAt": "2026-04-29T01:24:46Z",
+      "video": "assets/motion/multi-multi-app.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Wist",
@@ -23404,7 +24130,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-04-29T01:24:51Z"
+      "screenshotUpdatedAt": "2026-04-29T01:24:51Z",
+      "video": "assets/motion/wist-wist-chat.mp4",
+      "videoCapturedAt": "2026-12-18T21:10:25Z"
     },
     {
       "name": "Telkom-OT",
@@ -23485,7 +24213,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/giga-ai-giga-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "name": "Heynds",
@@ -23566,7 +24296,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Enterprise"
       ],
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/apollo-apollo-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "name": "Wrangle",
@@ -23607,7 +24339,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "Startup"
       ],
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/wrangle-wrangle-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "name": "Otter.ai",
@@ -23647,7 +24381,9 @@ window.INSPIRATION_DATA = {
       "companySize": [
         "MidMarket"
       ],
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/otter-ai-otter-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "nextsense-nextsense-io",
@@ -23696,7 +24432,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "May 01, 2026 06:51 PM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/nextsense-nextsense-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "defined-vc-definedvc-com",
@@ -23741,7 +24479,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "May 01, 2026 06:51 PM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/defined-vc-definedvc-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "spade-spade-com",
@@ -23829,7 +24569,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "May 01, 2026 06:51 PM",
       "screenshotCapturedAt": "2026-05-01T18:51:28Z",
-      "screenshotUpdatedAt": "2026-05-01T18:51:28Z"
+      "screenshotUpdatedAt": "2026-05-01T18:51:28Z",
+      "video": "assets/motion/ausify-ausify-com-au.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "felt-felt-com",
@@ -23877,7 +24619,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "May 01, 2026 06:51 PM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/felt-felt-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "chatbase-chatbase-co",
@@ -23920,7 +24664,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "May 01, 2026 06:51 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/chatbase-chatbase-co.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "graphite-graphite-com",
@@ -23964,7 +24710,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "May 01, 2026 06:51 PM",
       "screenshotCapturedAt": "2026-05-01T18:51:41Z",
-      "screenshotUpdatedAt": "2026-05-01T18:51:41Z"
+      "screenshotUpdatedAt": "2026-05-01T18:51:41Z",
+      "video": "assets/motion/graphite-graphite-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "braintrust-braintrust-dev",
@@ -24148,7 +24896,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "createdAt": "May 01, 2026 06:51 PM",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/dialpad-dialpad-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "cribl-cribl-io",
@@ -24193,7 +24943,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "March 28, 2024 5:49 PM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/cribl-cribl-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "truepic-truepic-com",
@@ -24238,7 +24990,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "April 16, 2024 1:01 PM",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/truepic-truepic-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "geological-society-of-america-geosociety-org",
@@ -24281,7 +25035,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "August 2, 2024 5:11 PM",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/geological-society-of-america-geosociety-org.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "aragorn-ai-aragorn-ai",
@@ -24368,7 +25124,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "April 26, 2024 11:50 AM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/klaviyo-klaviyo-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "tanium-tanium-com",
@@ -24458,7 +25216,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "March 28, 2024 5:28 PM",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/fireworks-ai-fireworks-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "lightcast-lightcast-io",
@@ -24504,7 +25264,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "April 4, 2025 4:14 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/lightcast-lightcast-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:13:07Z"
     },
     {
       "id": "varonis-varonis-com",
@@ -24548,7 +25310,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "webstacksClient": true,
       "createdAt": "July 1, 2024 12:24 PM",
-      "screenshotCapturedAt": "2026-05-01T19:58:30Z"
+      "screenshotCapturedAt": "2026-05-01T19:58:30Z",
+      "video": "assets/motion/varonis-varonis-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "turing-turing-com",
@@ -24637,7 +25401,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "March 28, 2024 4:58 PM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/sevenrooms-sevenrooms-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "deepgram-deepgram-com",
@@ -24682,7 +25448,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "March 29, 2024 12:16 PM",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/deepgram-deepgram-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "upkeep-upkeep-com",
@@ -24727,7 +25495,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "May 15, 2024 10:26 AM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/upkeep-upkeep-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "logicmonitor-logicmonitor-com",
@@ -24773,7 +25543,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "May 8, 2024 5:29 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/logicmonitor-logicmonitor-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "netlify-netlify-com",
@@ -24818,7 +25590,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "March 28, 2024 5:44 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/netlify-netlify-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "heygen-heygen-com",
@@ -24864,7 +25638,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "April 9, 2024 3:14 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/heygen-heygen-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "mutiny-mutinyhq-com",
@@ -24907,7 +25683,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "March 29, 2024 12:23 PM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/mutiny-mutinyhq-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "mentorcliq-mentorcliq-com",
@@ -24952,7 +25730,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "August 26, 2024 12:19 PM",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/mentorcliq-mentorcliq-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "modus-create-moduscreate-com",
@@ -24997,7 +25777,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "May 8, 2024 5:45 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/modus-create-moduscreate-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "breezeway-breezeway-io",
@@ -25085,7 +25867,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "April 4, 2025 4:14 PM",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/dandy-meetdandy-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "buildops-buildops-com",
@@ -25129,7 +25913,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "August 29, 2024 9:01 PM",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/buildops-buildops-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "workbright-workbright-com",
@@ -25171,7 +25957,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "March 29, 2024 2:58 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/workbright-workbright-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "rockbot-rockbot-com",
@@ -25212,7 +26000,9 @@ window.INSPIRATION_DATA = {
       "source": "claude-add",
       "webstacksClient": true,
       "createdAt": "April 1, 2024 6:42 PM",
-      "screenshotCapturedAt": "2026-05-01T19:59:55Z"
+      "screenshotCapturedAt": "2026-05-01T19:59:55Z",
+      "video": "assets/motion/rockbot-rockbot-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "controlup-controlup-com",
@@ -25255,7 +26045,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "April 9, 2024 12:02 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/controlup-controlup-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "9fin-9fin-com",
@@ -25300,7 +26092,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "February 1, 2025 4:55 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/9fin-9fin-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "supersure-supersure-com",
@@ -25342,7 +26136,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "February 1, 2025 4:54 PM",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/supersure-supersure-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "id": "stackpack-stackpack-ai",
@@ -25384,7 +26180,9 @@ window.INSPIRATION_DATA = {
       "webstacksClient": true,
       "createdAt": "October 10, 2024 4:15 PM",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/stackpack-stackpack-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "name": "Consensys",
@@ -25423,7 +26221,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 20, 2026 10:44 PM",
       "screenshot": "assets/screenshots/consensys-consensys-io.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/consensys-consensys-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "name": "Rig",
@@ -25498,7 +26298,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "May 20, 2026 10:44 PM",
       "screenshot": "assets/screenshots/isomeet-isomeet-com.jpg",
-      "screenshotCapturedAt": "2026-05-20T22:44:45Z"
+      "screenshotCapturedAt": "2026-05-20T22:44:45Z",
+      "video": "assets/motion/isomeet-isomeet-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:15:55Z"
     },
     {
       "name": "NovaVoice",
@@ -25572,7 +26374,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "May 20, 2026 10:44 PM",
       "screenshot": "assets/screenshots/topanga-topanga-io.jpg",
-      "screenshotCapturedAt": "2026-05-20T22:44:54Z"
+      "screenshotCapturedAt": "2026-05-20T22:44:54Z",
+      "video": "assets/motion/topanga-topanga-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Firsty",
@@ -25609,7 +26413,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "May 20, 2026 10:44 PM",
       "screenshot": "assets/screenshots/firsty-firsty-app.jpg",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/firsty-firsty-app.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Mollie",
@@ -25646,7 +26452,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/mollie-mollie-com.jpg",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/mollie-mollie-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "More Nutrition",
@@ -25684,7 +26492,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/more-nutrition-more-nutrition-webflow-io.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/more-nutrition-more-nutrition-webflow-io.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "General Intelligence Company",
@@ -25721,7 +26531,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/general-intelligence-company-generalintelligencecompany-com.jpg",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/general-intelligence-company-generalintelligencecompany-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "ON.Energy",
@@ -25759,7 +26571,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/on-energy-on-energy.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/on-energy-on-energy.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "MindMarket",
@@ -25796,7 +26610,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/mindmarket-mindmarket-com.jpg",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/mindmarket-mindmarket-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Novu",
@@ -25870,7 +26686,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/aqua-voice-aquavoice-com.jpg",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/aqua-voice-aquavoice-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Twenty",
@@ -25907,7 +26725,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/twenty-twenty-com.jpg",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/twenty-twenty-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Phantom",
@@ -25946,7 +26766,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/phantom-phantom-com.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/phantom-phantom-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Anima",
@@ -25982,7 +26804,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/anima-anima-ai.jpg",
-      "screenshotCapturedAt": "2026-06-03T19:34:22Z"
+      "screenshotCapturedAt": "2026-06-03T19:34:22Z",
+      "video": "assets/motion/anima-anima-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Daydream",
@@ -26055,7 +26879,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/complex-law-complexlaw-co-uk.jpg",
-      "screenshotCapturedAt": "2026-06-03T19:34:32Z"
+      "screenshotCapturedAt": "2026-06-03T19:34:32Z",
+      "video": "assets/motion/complex-law-complexlaw-co-uk.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Acctual",
@@ -26091,7 +26917,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/acctual-acctual-com.jpg",
-      "screenshotCapturedAt": "2026-06-03T19:34:38Z"
+      "screenshotCapturedAt": "2026-06-03T19:34:38Z",
+      "video": "assets/motion/acctual-acctual-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Browserbase",
@@ -26164,7 +26992,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/anchor-getanchor-co.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/anchor-getanchor-co.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Oryzo",
@@ -26197,7 +27027,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/oryzo-oryzo-ai.jpg",
-      "screenshotCapturedAt": "2026-06-03T19:35:04Z"
+      "screenshotCapturedAt": "2026-06-03T19:35:04Z",
+      "video": "assets/motion/oryzo-oryzo-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Frontify",
@@ -26271,7 +27103,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/function-health-functionhealth-com.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/function-health-functionhealth-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Resend",
@@ -26306,7 +27140,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/resend-resend-com.jpg",
-      "screenshotCapturedAt": "2026-06-03T19:35:53Z"
+      "screenshotCapturedAt": "2026-06-03T19:35:53Z",
+      "video": "assets/motion/resend-resend-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Parker",
@@ -26381,7 +27217,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/lightdash-lightdash-com.jpg",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/lightdash-lightdash-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "ToDesktop",
@@ -26417,7 +27255,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/todesktop-todesktop-com.jpg",
-      "screenshotCapturedAt": "2026-06-03T19:36:11Z"
+      "screenshotCapturedAt": "2026-06-03T19:36:11Z",
+      "video": "assets/motion/todesktop-todesktop-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:18:36Z"
     },
     {
       "name": "Ease Health",
@@ -26454,7 +27294,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/ease-health-easehealth-com.jpg",
-      "screenshotCapturedAt": "2026-06-03T19:36:17Z"
+      "screenshotCapturedAt": "2026-06-03T19:36:17Z",
+      "video": "assets/motion/ease-health-easehealth-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Voiceflow",
@@ -26489,7 +27331,9 @@ window.INSPIRATION_DATA = {
         "Pages": []
       },
       "createdAt": "June 03, 2026 07:32 PM",
-      "screenshot": null
+      "screenshot": null,
+      "video": "assets/motion/voiceflow-voiceflow-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Mews",
@@ -26526,7 +27370,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "June 03, 2026 07:32 PM",
       "screenshot": "assets/screenshots/mews-mews-com.jpg",
       "screenshotCapturedAt": "2026-07-27T16:44:04Z",
-      "screenshotUpdatedAt": "2026-07-27T16:44:04Z"
+      "screenshotUpdatedAt": "2026-07-27T16:44:04Z",
+      "video": "assets/motion/mews-mews-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Biograph",
@@ -26562,7 +27408,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/biograph-biograph-com.jpg",
-      "screenshotCapturedAt": "2026-07-27T16:43:04Z"
+      "screenshotCapturedAt": "2026-07-27T16:43:04Z",
+      "video": "assets/motion/biograph-biograph-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Runner",
@@ -26635,7 +27483,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/daylight-godaylight-com.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/daylight-godaylight-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Orchid",
@@ -26671,7 +27521,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/orchid-orchid-ai.jpg",
-      "screenshotCapturedAt": "2026-07-27T16:43:16Z"
+      "screenshotCapturedAt": "2026-07-27T16:43:16Z",
+      "video": "assets/motion/orchid-orchid-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "ReadMe",
@@ -26745,7 +27597,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/contra-labs-contralabs-com.jpg",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/contra-labs-contralabs-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Kastle",
@@ -26783,7 +27637,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/kastle-kastle-ai.jpg",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/kastle-kastle-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Tempo",
@@ -26821,7 +27677,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/tempo-tempo-xyz.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/tempo-tempo-xyz.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Corgi",
@@ -26858,7 +27716,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/corgi-corgi-insure.jpg",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/corgi-corgi-insure.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Perplexity Personal Computer",
@@ -26894,7 +27754,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/perplexity-personal-computer-perplexity-ai.jpg",
       "screenshotCapturedAt": "2026-10-07T15:59:48Z",
-      "screenshotUpdatedAt": "2026-10-07T15:59:48Z"
+      "screenshotUpdatedAt": "2026-10-07T15:59:48Z",
+      "video": "assets/motion/perplexity-personal-computer-perplexity-ai.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Norma",
@@ -26928,7 +27790,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/norma-nor-ma.jpg",
       "screenshotCapturedAt": "2026-09-17T18:43:37Z",
-      "screenshotUpdatedAt": "2026-09-17T18:43:37Z"
+      "screenshotUpdatedAt": "2026-09-17T18:43:37Z",
+      "video": "assets/motion/norma-nor-ma.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Central",
@@ -26965,7 +27829,9 @@ window.INSPIRATION_DATA = {
       },
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/central-centralhq-com.jpg",
-      "screenshotCapturedAt": "2026-07-27T16:43:46Z"
+      "screenshotCapturedAt": "2026-07-27T16:43:46Z",
+      "video": "assets/motion/central-centralhq-com.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Billow",
@@ -27002,7 +27868,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "July 27, 2026 04:42 PM",
       "screenshot": "assets/screenshots/billow-billow-so.jpg",
       "screenshotCapturedAt": "2026-10-01T13:21:47Z",
-      "screenshotUpdatedAt": "2026-10-01T13:21:47Z"
+      "screenshotUpdatedAt": "2026-10-01T13:21:47Z",
+      "video": "assets/motion/billow-billow-so.mp4",
+      "videoCapturedAt": "2026-12-18T21:20:49Z"
     },
     {
       "name": "Pylon",
