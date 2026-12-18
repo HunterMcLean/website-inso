@@ -74,7 +74,7 @@ web-inspo-library/
 │   ├── styles.css                     # all styles, single file
 │   ├── app.js                         # all JS, single file (no build)
 │   ├── screenshots/                   # <id>.jpg — 800px JPEGs
-│   └── motion/                        # <id>.mp4 — 5s muted loader/hero clips (pilot: 16 entries)
+│   └── motion/                        # <id>.mp4 — 5s muted loader/hero clips (450 of 588 entries, ~144 MB)
 ├── data/
 │   ├── inspiration.json               # SOURCE OF TRUTH
 │   ├── inspiration.js                 # auto-generated shim, window.INSPIRATION_DATA, used for file:// preview
@@ -274,7 +274,7 @@ Records ~12 s from the moment of navigation (so the loader is caught) using CDP 
 
 **Why it once felt laggy**: playback was never the problem (0 dropped frames, steady cadence). The first version kept the first 6 s after navigation at 15 fps, so e.g. Sphere sat static for ~3 s and Agentcard had 80% repeated frames. Measure a clip by seeking it frame by frame (fetch it as a blob first: `python -m http.server` has no Range support) and counting near-identical consecutive frames and the time of the first movement.
 
-**Storage**: clips live in git under `assets/motion/`. Fine for a pilot (~6 MB); at library scale (~150 MB, repo is already ~210 MB) move them to object storage (R2 / Supabase) and store a full URL in `video` — the front end uses the string as-is.
+**Storage**: clips live in git under `assets/motion/` (450 clips, ~144 MB; `.git` is ~370 MB). Every re-record of a clip adds its full size to git history, so do NOT bulk re-record (`--only` on hundreds, or `--retry`) before moving clips to object storage (R2 / Supabase) with a full URL in `video` — the front end uses the string as-is. Rollout result: 572 attempted -> 438 kept, 101 judged static (kept as stills), 33 failed (11 dead domains, SSL errors, timeouts; `data/motion-report.json`, untracked). Two kept clips were dropped by eye review (hiro, hydra: 404 / expired-domain pages).
 
 ### Deploys
 
