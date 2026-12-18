@@ -74,7 +74,7 @@ web-inspo-library/
 │   ├── styles.css                     # all styles, single file
 │   ├── app.js                         # all JS, single file (no build)
 │   ├── screenshots/                   # <id>.jpg — 800px JPEGs
-│   └── motion/                        # <id>.mp4 — 6s muted looping loader/hero clips (pilot: 16 entries)
+│   └── motion/                        # <id>.mp4 — 5s muted loader/hero clips (pilot: 16 entries)
 ├── data/
 │   ├── inspiration.json               # SOURCE OF TRUTH
 │   ├── inspiration.js                 # auto-generated shim, window.INSPIRATION_DATA, used for file:// preview
@@ -270,7 +270,9 @@ python3 scripts/capture_motion.py --new              # claude-add entries from t
 python3 scripts/capture_motion.py --all-missing      # everything without one (~40 min for the library)
 ```
 
-Records ~6s from the moment of navigation (so the loader is caught) using CDP `Page.startScreencast`, trims leading blank frames, resamples to 15 fps, encodes 800x500 H.264 at ~0.5 Mbps (~200-400 KB) with `scripts/encode_motion.swift`, then writes `video` onto the entry. Clips under `--min-motion` (static heroes) are not attached; the report is `data/motion-report.json`. Review a contact sheet of the results before pushing. NOT yet part of `add_and_push.py`: new sites get a still only until `--new` is run.
+Records ~12 s from the moment of navigation (so the loader is caught) using CDP `Page.startScreencast`, then keeps the most active 5 s stretch (`pick_window`: highest summed frame change, nudged to start ~0.3 s before the first real movement, so hover never opens on a static or loading hold; minimum 3 s, a page that stops repainting counts as holding its last frame). Resamples to 24 fps, encodes 800x500 H.264 at ~0.7 Mbps (~150-450 KB) with `scripts/encode_motion.swift`, then writes `video` + `videoCapturedAt` onto the entry (the front end appends `?v=<videoCapturedAt>` so a re-recorded clip busts the 1-day cache). Clips under `--min-motion` (static heroes) are not attached; the report is `data/motion-report.json`. Review a contact sheet of the results before pushing. NOT yet part of `add_and_push.py`: new sites get a still only until `--new` is run.
+
+**Why it once felt laggy**: playback was never the problem (0 dropped frames, steady cadence). The first version kept the first 6 s after navigation at 15 fps, so e.g. Sphere sat static for ~3 s and Agentcard had 80% repeated frames. Measure a clip by seeking it frame by frame (fetch it as a blob first: `python -m http.server` has no Range support) and counting near-identical consecutive frames and the time of the first movement.
 
 **Storage**: clips live in git under `assets/motion/`. Fine for a pilot (~6 MB); at library scale (~150 MB, repo is already ~210 MB) move them to object storage (R2 / Supabase) and store a full URL in `video` — the front end uses the string as-is.
 

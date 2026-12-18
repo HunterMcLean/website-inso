@@ -10,8 +10,8 @@ Run from the project root, on the Mac (needs Playwright + Pillow + `swift`, no f
 
 Flags:
     --seconds N       clip length after the first painted frame (default 6)
-    --fps N           output frame rate (default 15)
-    --mbps X          H.264 average bitrate (default 0.5)
+    --fps N           output frame rate (default 24)
+    --mbps X          H.264 average bitrate (default 0.7)
     --concurrency N   pages recorded at once (default 3; higher starves frame rate)
     --min-motion X    mean frame-to-frame diff (0-255) below which a clip is dropped (default 0.6)
     --no-write        record + encode into assets/motion but leave inspiration.json alone
@@ -79,15 +79,37 @@ async def record(browser, entry, args, sem):
         return entry["id"], frames, err
 
 
+def pick_window(frames, seconds):
+    """Return the start time of the most active `seconds`-long stretch, nudged to begin just before
+    the first real movement in it, so hover never starts on a static/loading hold."""
+    thumbs = [Image.open(io.BytesIO(b)).convert("L").resize(THUMB) for _, b in frames]
+    ts = [t for t, _ in frames]
+    ch = [0.0] + [ImageStat.Stat(ImageChops.difference(thumbs[i - 1], thumbs[i])).mean[0] for i in range(1, len(thumbs))]
+    best_s, best_sum, j = ts[0], -1.0, 0
+    for i, s in enumerate(ts):
+        while j < len(ts) and ts[j] <= s + seconds:
+            j += 1
+        tot = sum(ch[i:j])
+        if tot > best_sum + 1e-6:          # strict > keeps the earliest window on ties
+            best_s, best_sum = s, tot
+    onset = next((ts[i] for i in range(len(ts)) if ts[i] >= best_s and ch[i] > 0.5), best_s)
+    start = max(ts[0], onset - 0.3)
+    return min(start, max(ts[0], ts[-1] - seconds))
+
+
 def build_clip(entry_id, frames, args, frames_root):
-    """Trim leading blanks, resample to constant fps, write JPEGs. Returns (n_frames, motion)."""
+    """Trim leading blanks, pick the most active stretch, resample to constant fps, write JPEGs.
+    Returns (n_frames, motion)."""
     frames = sorted(frames, key=lambda f: f[0])
     start = next((i for i, (_, b) in enumerate(frames) if not is_blank(b)), None)
     if start is None:
         return 0, 0.0
     frames = frames[start:]
-    t0 = frames[0][0]
-    n = int(args.seconds * args.fps)
+    t0 = pick_window(frames, args.seconds)
+    t_end = frames[-1][0]
+    # A page that stops repainting stops sending frames, so its last frame is really held on for a while:
+    # credit 1.5 s of hold and never make a clip shorter than 3 s.
+    n = int(min(args.seconds, max(t_end + 1.5 - t0, 3.0)) * args.fps)
     d = frames_root / entry_id
     shutil.rmtree(d, ignore_errors=True)
     d.mkdir(parents=True)
@@ -121,10 +143,10 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--new", action="store_true")
     ap.add_argument("--all-missing", action="store_true")
-    ap.add_argument("--seconds", type=float, default=6.0)
-    ap.add_argument("--fps", type=int, default=15)
-    ap.add_argument("--mbps", type=float, default=0.5)
-    ap.add_argument("--concurrency", type=int, default=3)
+    ap.add_argument("--seconds", type=float, default=5.0)
+    ap.add_argument("--fps", type=int, default=24)
+    ap.add_argument("--mbps", type=float, default=0.7)
+    ap.add_argument("--concurrency", type=int, default=2)
     ap.add_argument("--min-motion", type=float, default=0.6)
     ap.add_argument("--no-write", action="store_true")
     args = ap.parse_args()

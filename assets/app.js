@@ -865,9 +865,14 @@
   }
   var motionPrefetchIO, motionQueue = [], motionBusy = false, motionActive = null;
 
+  // ?v=<capture time> busts the 1-day cache whenever a clip is re-recorded under the same filename
+  function motionSrc(e) {
+    return e.video + (e.videoCapturedAt ? "?v=" + encodeURIComponent(e.videoCapturedAt) : "");
+  }
+
   function motionTag(e, cls) {
     if (!e.video || !motionAllowed()) return "";
-    return `<video class="${cls}" data-src="${escapeHtml(e.video)}" muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video>`;
+    return `<video class="${cls}" data-src="${escapeHtml(motionSrc(e))}" muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video>`;
   }
 
   function motionLoad(v) {   // attach the source and resolve when it can play through (or fails / times out)
@@ -2066,7 +2071,7 @@
     }
 
     body.innerHTML = `
-      <div class="detail-thumb">${e.screenshot ? `<img src="${escapeHtml(e.screenshot)}" alt="${escapeHtml(e.name)}"/>` : `<div class="detail-thumb-empty">screenshot pending</div>`}${e.video && motionAllowed() ? `<video class="detail-motion" src="${escapeHtml(e.video)}" muted loop autoplay playsinline tabindex="-1" aria-hidden="true"></video>` : ""}</div>
+      <div class="detail-thumb">${e.screenshot ? `<img src="${escapeHtml(e.screenshot)}" alt="${escapeHtml(e.name)}"/>` : `<div class="detail-thumb-empty">screenshot pending</div>`}${e.video && motionAllowed() ? `<video class="detail-motion" src="${escapeHtml(motionSrc(e))}" muted loop autoplay playsinline tabindex="-1" aria-hidden="true"></video>` : ""}</div>
       <div class="detail-header">
         <div>
           <div class="detail-name">${escapeHtml(e.name)}</div>
