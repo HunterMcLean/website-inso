@@ -28741,6 +28741,101 @@
       "screenshotUpdatedAt": "2026-12-17T17:45:16Z",
       "video": "assets/motion/agentcard-agentcard-com.mp4",
       "videoCapturedAt": "2026-12-18T19:01:41Z"
+    },
+    {
+      "name": "Town",
+      "url": "https://www.town.com",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI"
+      ],
+      "designAesthetic": [
+        "Editorial"
+      ],
+      "wordAssociations": [
+        "Friendly",
+        "Playful",
+        "Approachable",
+        "Natural"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Illustrations/Animations",
+          "Color Usage"
+        ],
+        "Atoms/Molecules/Organisms": [],
+        "Components": [
+          "Hero",
+          "Trustbar",
+          "Primary Navigation",
+          "Tabbed Switcher"
+        ],
+        "Pages": []
+      },
+      "typefaces": [
+        "ABC Diatype"
+      ],
+      "industryLeader": false,
+      "unconventional": false,
+      "siteStructure": [],
+      "domain": "town.com",
+      "id": "town-town-com",
+      "createdAt": "December 29, 2026 07:24 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/town-town-com.jpg",
+      "screenshotCapturedAt": "2026-12-29T19:24:44Z"
+    },
+    {
+      "name": "Exa Connect",
+      "url": "https://exa.ai/connect",
+      "companyType": [
+        "B2B"
+      ],
+      "companyIndustry": [
+        "AI",
+        "Dev Tools"
+      ],
+      "designAesthetic": [
+        "Editorial",
+        "Minimalist"
+      ],
+      "wordAssociations": [
+        "Technical",
+        "Modern",
+        "Authoritative"
+      ],
+      "standoutElements": {
+        "Overall Styles": [
+          "Color Usage",
+          "3D Graphics",
+          "Illustrations/Animations"
+        ],
+        "Atoms/Molecules/Organisms": [
+          "Eyebrows"
+        ],
+        "Components": [
+          "Hero",
+          "Trustbar"
+        ],
+        "Pages": [
+          "Product/Solution Page"
+        ]
+      },
+      "typefaces": [
+        "Martina Plantijn",
+        "Timeless Sans"
+      ],
+      "industryLeader": false,
+      "unconventional": false,
+      "siteStructure": [],
+      "domain": "exa.ai",
+      "id": "exa-connect-exa-ai",
+      "createdAt": "December 29, 2026 07:24 PM",
+      "source": "claude-add",
+      "screenshot": "assets/screenshots/exa-connect-exa-ai.jpg",
+      "screenshotCapturedAt": "2026-12-29T19:24:50Z"
     }
   ]
 }
