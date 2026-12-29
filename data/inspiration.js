@@ -28786,7 +28786,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 29, 2026 07:24 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/town-town-com.jpg",
-      "screenshotCapturedAt": "2026-12-29T19:24:44Z"
+      "screenshotCapturedAt": "2026-12-29T19:24:44Z",
+      "video": "assets/motion/town-town-com.mp4",
+      "videoCapturedAt": "2026-12-29T19:25:23Z"
     },
     {
       "name": "Exa Connect",
@@ -28836,7 +28838,9 @@ window.INSPIRATION_DATA = {
       "createdAt": "December 29, 2026 07:24 PM",
       "source": "claude-add",
       "screenshot": "assets/screenshots/exa-connect-exa-ai.jpg",
-      "screenshotCapturedAt": "2026-12-29T19:24:50Z"
+      "screenshotCapturedAt": "2026-12-29T19:24:50Z",
+      "video": "assets/motion/exa-connect-exa-ai.mp4",
+      "videoCapturedAt": "2026-12-29T19:25:23Z"
     }
   ]
 };
